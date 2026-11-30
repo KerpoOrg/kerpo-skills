@@ -1,1665 +1,8 @@
 lockfile_version: '1'
-generated_at: '2026-11-20T10:55:46.699605+00:00'
+generated_at: '2026-11-30T11:19:31.831774+00:00'
+apm_version: 0.36.1
 dependencies: []
 deployments:
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-aggregate-benchmark/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:0f764e20608cbad0d222f1a7989703daf9388d0dcc863a46984f5eb4705e22a5
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-aggregate-benchmark/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-aggregate-benchmark/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c5d382c41a840445dc71742fa71ef6af4e60d7404f8f24b282e8e9c615e54e17
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-aggregate-benchmark/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-benchmark/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:69062e76f9d01641135ab9293c055d62775dfd812a2a6127e7b9b8e6caedbe6f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-benchmark/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-benchmark/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:dc059b3393520c60933ac760b4ff279b7d43b1de4cb33877aa4b344517d0b4b0
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-benchmark/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-grade/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:885b2304bdb485cfabc1328d9c4a532b127c30fcc9a1daabab3dfd41ba968b24
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-grade/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-grade/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:98b4156b5cef7a3ea1f9b9a8d71fba314533efc72226e1179cc1854db5494279
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-run/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:83bf5d4706a5d023d8d659f55c4fc7e976735018bcbe208058314eda728a43ce
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-run/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval-run/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eb8096135469b9e8e06187c89d88a3f6a7344ea2d09717ae66e33aa2799501fd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:5bf81216611b3f2064a3c1a46ae85fd33dd237f4bd58a7e539e46cd1ce67f9a5
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d4a30b17695cb3460dbc805afcfa1ad6fb88c8c4cf2a306357803d327843e8d8
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:9dcdff9d47fd9189a2f59d80caf380fa5abd04e261936b8bbeacb41f0eb17e72
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-eval/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-example
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: null
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-example/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:178ec74ce01ef94bcb7cef6c6e77276c681746e60ef0b4ab5ebc4e0eab87d591
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-example/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:8bd431aeadb8fb05a28ef1ba2f4550ddec508570611bd77549e57122cabf9879
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-example/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:7aeefac425003d0b102ac9124aa2b7169d6198ef034f53a3d83d7518c168641d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-example/references/context.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:9bf3df0c2ac3001da5429f15b999ac1b5c54e2499c0675d4e76ddc60cdaa4de0
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-content-policy-learn/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a9130c455daa1d33580f756921275fb88e16ab573da178f29eb50c1a77e3db91
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-content-policy-learn/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:869d7624a22cc577b2bd4ddd6fcc31c821c4b2a670abcdc4297282f00b1a7c12
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-content-policy-learn/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a6abe9e69f15ceca74072a577e69a3a72c2a0a62304245a486297b1c18d47193
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-content-policy-learn/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4dcd536382f96d921f8e4ac89b88b542ef783aaea1bed68aba6735e004a46d75
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:852784ef98b75cb79821d9786bda562423de079157b8586fe817fe4f077cfa20
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ed8bfbe3eb132d63bf0d7fc18e428a9f5d3cf79f4f6750b31af2a903050b99a8
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:2e1523994fdc5f09d07c8b34a9d94ecfbb0a05fcb3f351b93c39991f35ab91ff
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:1e4a7a5b9df355e8599c6ef98b5d4d72467b766df6993efe8f5054f192d6d1a7
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eac0c83383ab6844bb41888161fc4a39557bc999ab57a95ea56e7ffb88c43eb8
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours/dependabot.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4899e1e2c0d31ff6fa06bf24d8c2b2c5a83b314009fc6e01e06fb0c4ad5540fd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours/renovate.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:17249cf41b0566e1f2e834d665ddd72d8daa2ba14c517c89f2d8e9d70835a901
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/references/migration-analysis.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:080a9adf262f6e262b62456ebd97eb8ea477685178ccc1d38a6f5ef0ba424b50
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-dep-bot-pr/references/safety-policy.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4832f0d2174b2ead3b3c8372e93772684d99e95710b7aff684cf1af751692b11
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-assign/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:42ed75fb7577273e057f07de85eb8e85572e3ab7149025358d2ed9066448705c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-assign/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d93da9a4c3bff2ce258a3c5ef1b81bb6daca8fe4ee1383708a4ba22df767b0b2
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-assign/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eddd60d32bd222fb0542be8391f332a1a3056d462e88b1812c0ed946f907efdd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-done/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:6b39271e79e4fed3f97b2a01221bfb37919222c1861772d428b13a018c7561b1
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-done/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:322fd8a53ee86d7f7af7277fad438776e578689fa93f47a72e1f2e32efa14576
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-done/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:0cc77dd06b23aa07bd11dc9528e498b88d3994ac3cb5035af77a77bb5c570b2a
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-done/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:8773bcc09e0d5cad301ccdd236d60e6c04681df1a048880cbd8f115295a8650f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-done/references/format-discovery.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:de66ed4a4ddfe67ef11734d3e5f49843302691576691a097be0ba7a2996c2bf5
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e14b96c3c2bf405560b0795ba5a99e365c5c1490edb0128345095107914f9aa9
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:7387b7c3e916c620598e0b77c061c7b56069490a40214284534ce27aa41ceb25
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e8125f67f55ddda5aea4a866acd4e24958f7f08a5714d36a0ada606fa0b01c3c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:6aa4f903d1b941da78c0b1df2c4bec53e48b02063ae7dd5d62cb4cd36d656a8a
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/references/duplicate-matching.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:43d497505a329857c27ae2b73f40e8585bb7ff7ae569d011a326a79823e69f57
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-start-work/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:9e390ac2ecb77c9415806bd442c3db2859f1c3c32c1fd62c322d04b92b29eb36
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-start-work/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:09791b357904cf67dea46c373c8f8a87f4dea6ac237713f3049ddb66ddc994bc
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-start-work/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:379041aff3157944bf43c16c0c0c9d6620c0a3b458852e712071ae85b60df69d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-issue-start-work/references/conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-checklist-maintain/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:65d10f34f105359265d053d19a11d8d4b0da8c3eea4ef2389294db98206c45f3
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:bec8e4715951eeb9c775aa034cecb27cc6e538017dba8740aeefc98d06dce3bd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:13ffdaac615b6cc00903ec1c0442fdb3005378cb6af9784d240c8ed788ad1377
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ba87dcc790a4ad4501f026b110066ea0a6281972e3b04285c38b3d815252b082
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-checklist-maintain/references/checklist-evidence.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e9c86ca41fff1b0c6c73bf53a314349db2c94218dd128c995b79c48983a23516
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-implementation-notes/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:5087187da12055434e34d981ae0153c94e08ba1136142303b2d8beb874e179e9
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:14e003590dcd4e67261b4d09d3d5bc87c85e504e6d4894e8d5e116bbdb956023
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ef6fd861629319b435c47675db7c94b28f1974a6515f991a17e68a6322d7e048
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:5e53467818c6f97f52ee5e4ff4632e196626bdf80bcfadc720b0da15fb912b1f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-implementation-notes/references/implementation-story.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:5ce1b08df7862b58986d7511d6c3c9d7f045c389dc2779688af63519503965fe
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-issue-links/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:92d0d32d3fa6c2b87d631b627349550f99dc1a22997c1c4a6f86ee873a3a2d6e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-issue-links/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:dd774f4f2aef5bcb8baf0e84277a451ecdb2c93158c90f568c739567fdfef4a6
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-issue-links/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:1605df2747d2296b5ae9034c7f203e30f471f64e261e4e0304f15f67890dcb82
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-issue-links/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:774dc8537533579eb6724d6478deed46ed4c3ac93cd362de9ea20fd35b67f579
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gh-pr-issue-links/references/linking.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ab72a0ef31e2228880f76d4ee5d2ae63190f125d6b65b201378692e60a11f91d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-branch-create/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:0aa215b0b0632f56765f05fd34cf69595c26dbc4f46e747a2300a9233e3eba97
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-branch-create/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e5e390573345332ec62bb3ffe8a6770825f9c33aa71bbf79d710f24c0642d98f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-branch-create/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b131577470bb107bac2b651e223b773918b60cb8e12f42184f3dc3fbd3b0a50f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-branch-create/references/conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-context/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:1633ee6293b6b2e92891dca9af6cba454734f917997fe9acbd86a21d88ec5c40
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-context/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e186abf218131804a4d9ae83f52db35ecff7ec2e98388d4712cd10dcfc8247de
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-context/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d1517862fb7f2041ac63ea6ed4ed0fed0d329409a44c562b94ad0aad1843158d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-status/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:41360c409909bc5c04780b59c61e52a01337e2944c60dde10745660766ab69d4
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-status/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:05c8e1dc8fb1d41bc0704dc9f5d452dd748c08cb79d8a1c5051e15862f152b29
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-status/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c056c5e5adc7fb87dede55eafe767f3c672aaebb2d643a9165e0eb9c19bc052a
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-add/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c313b8d2f663d6e226dd8377eb3097656fbbe7c8e00bd78a6fbcb6a8ac42b036
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-add/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c06659625a1519d52966a78729ca7b7ee5ed86ac7cefc5f61cf6a51d390d44fe
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-add/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:fdd56277ed2fd2cc9f6c254f627a9d8e30bd1ae894bb693c62a850d76f802f94
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-add/references/conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-clean/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-clean/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e83d0c1306e9b5f8cb7f3c8e00f8c118246375424dfe9f1b12ccc62297ece8a5
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-clean/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b39bcf76af2f3e46bce95821b7b467eeaed4750d350529a0b7273189868c3e33
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-clean/references/conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-clean/references/safety.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d2ef7e3490bf9d09420c850df656370074d3e79a5acbdab974f5328396483b46
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-enter/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:af6747fecca2fb5286a4280de8062dcf7d05983900ca2b99938e757e1cf3db7c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-enter/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:3fa35cabdce8b2b77fbcc57263e2a04723aa78ecd9164cfdb4ada117a53432fe
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-enter/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e01cb5439356e720306ca0d35e1df61a68d803f50210a603635eb9dc40ae8d06
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-enter/references/conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-git-worktree-enter/references/cursor-enter.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b1a1b52ed05f7560a725343611c1a69f3b0efffcc82542346cd7acb25c8c6c19
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gl-content-policy-learn/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a6e2a26c2b3f0d7fcc6ae21369ec7a6579c41cfd6bf85171c74227898ee561be
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gl-content-policy-learn/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e410fff54bd74d02f0e45b23c3bbd145ce7e8730d736eda3ca94ff2ce83349d4
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gl-content-policy-learn/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:1a70f80eabda1815602a81a04caca649e088009bbc1f3abe89a05bec7275f21d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-gl-content-policy-learn/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:056426e199caccfd8736e5111ce2fb0505e8f73678cc62661f1474ef49959587
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-grade-eval/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:5eb6ee546905a6fbba4d41d60deb4beaf2bb08939c2a6f945f22c0961d9a7e6c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-grade-eval/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-grade-eval/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:58e1cf21cd94b1b492b461af3dbe1ecf428e9db9343495dfe1410e0c89e00f84
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-grade-eval/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:3b36cfd9df9a4309a67ba8d922f7206485f03b7018d1261b58a095563e289beb
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c0501c1b5a808c313392a28b7159108bcb6b275f7891d47b0acf52c49a888351
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a7761d08c53ea5c4a10afbf1039a3e637e52676a65e53d38f639ab23e042ec8d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/references/reserved-mise-commands.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/references/scaffold.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:7de686ae09b9f776d773c8a7277e565f5d8f10fd81ae7523c7c293a4c8582098
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-create/references/task-conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4c7d47a12818e8af8b6afb37aacd6bdab3bd2092c69090e10e78185ba67a4247
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b3b394960498156a01b2f7621aefedf86b726f05e068b97c1da540132c1a75d3
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:212b6d883172e6cd4adfa99c8030b2a6d6ce8b7eab27294a71c15f432c699aae
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/references/refactor-playbook.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:89f3857e575dc7dd9419e8eef2962168eb2bbdaf357a0592893c91e0afb88c7d
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/references/reserved-mise-commands.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-refactor/references/task-conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:e3a3810a744a54c5d569b81581c4cb17062f62c3bb8243a7bba1b7c137384fdd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d1e44d78e12df27feb2c244b8286e7bbcbc1993304da05d99220b34e34d5ff79
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c9afd3689d88bfe86c5d493d3d5dda4c15496ce4879dd273e4f8ac906ca45785
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/references/reserved-mise-commands.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/references/task-conventions.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-mise-task-validate/references/validate-rules.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b7059353b46ebfd6927bfcef76a64974bcf313e7627a96f2a45c054efa97ac54
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-eval-case/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:6f06141205cecadfc2c848862116523f1f0c4f63aa0ee0b4e42c3c26e0fc0f27
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-eval-case/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-eval-case/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c6ace2f7e2c8f9810b7dd279e1bb261416fcf44de3786f2f5d02f1694a602255
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-eval-case/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-skill-evals/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:2938880f4f400434e9a7be5263ce3e21b84c55f0d52ba83522316a0595a8f80e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-skill-evals/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:3f8ade93a866abe869e6f4b61cb6eeec4fdc735efc0bb5622cbac9332a69d4cb
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-skill-evals/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:0b0b14180996b4a2884e5085e1104a3f76b11ac55f885e845ffb6e25920a2de2
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-run-skill-evals/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-conflicts/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:6811c0004f7164bdcea280d1c977838b52768c312d67e70bc54ec42f9f95d84e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-conflicts/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c9e1d2fcc5fc8cfd08433dfd1e42a3e8d438dca42d0d5fde69f4a4387e7b8a35
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-conflicts/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d082197d88a3f4ae9dcb7752a7c3122ef75c52df15dc45d58a46b36bb20440aa
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-conflicts/references/kerpo-domains.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:2977209169af853c41fef6eb482569a4b634b5e755d52bfdb0cd45f323d7b124
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-benchmark/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d370336d23e227f7ad59141931cf491cf9ee80633a9d3017fcd85986c1561366
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-benchmark/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-benchmark/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:7de1c5d6314d4e9a2c438ba08a6d4ff87ae8772fde6e10bad6474e1b3734cffd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-benchmark/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-grade/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:6d7d78cb1dd80056fd61c6c24e1f360c1056c38d1e1887ebfdeb1f9bd59060c9
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-grade/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-grade/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4462cba9d6686d9e1d4e0d05fb6b1be23d6df498e7b599d7c13fe6f895aa94e1
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-run/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a425ba9042cde0645910f4154b0a1879433f92a3b110bf96ba1fb2b32de88413
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-run/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval-run/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:996afa9dce6a746b12767a29f5e041fba4b6cdffc0b1c81423a389f7a94bcaaa
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4c802f039bbfaed4597457b6fc743930ec258a68b378b02b775c37d84f63403b
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d4a30b17695cb3460dbc805afcfa1ad6fb88c8c4cf2a306357803d327843e8d8
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:87bb34d8ecd8f669af8057b9c2a2897aa79edc4b19622fae6079a5d88690c1fd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-eval/references/eval-workspace.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-from-script
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: null
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-from-script/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:b2c0ebf9bc41ea065d0136bc7751f383031a783308ae20bfc6837684d1b6f125
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-from-script/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:8d20c7cba5aaf707ab6892b4e8e8e8933a274254b93b3be47f09998ed5ecaeb3
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skill-from-script/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:134da36749b375a64f2f804040e0ebf0fd03519624eecd3cea8f75f418193756
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skills-feedback/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a6c92328f685b3745ec2dc2dd10261d5c1593a59cc4f1a1e602a41f234952759
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skills-feedback/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:4b52e48935ac4d63f1d2e3c04510a867fd2e6ec609e3af88e0393436f3b56572
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skills-feedback/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:15f0e654053927462d3c488b1dd8f396d6231e928b59e9646475f30ac58544ae
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-skills-feedback/references/issue-templates.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:efb1c318daa5ea6d0fb253579c3204c75b22b575bd8288a7b1df6509527fda64
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:c148f8276e7f2439cb6e8678ca15dd90ebf3c8916827ce7b3d1bfd9294504fb0
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a6ce871a225fc16f655bbfc3b0d158faad36d25f1ad615662d476f7c1561a412
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:a9b1af81ba380987db57c79ea73318907fbc67b4bc2448a239801a73b1efd7fd
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/evals/trigger-results.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ef20350b8136ef98179b3679606429eead3420be3c8b7d1a6bef44156d3c8cd5
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/references/good-tests.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-tdd/references/mocking.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-find-untested-candidates/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:7b963026fd9b52f1c0483d32c56dd9da8b3432969cb310be79db4616e0528775
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-find-untested-candidates/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:158e54487cb4313ffd2fcd0b5ae42d44f6a5aac099312f9976f9e99ce9b1251c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-find-untested-candidates/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:89b701583ba4e85ea2262c1c9da68c24f26a767cc970e8519500863bd1a34bb4
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-review/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:9febcd56d7915d6a82224a66cc67343d8e51fcc81b02bf351e0c84c7e8da04b0
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-review/evals/eval_queries.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:84e6a419b8ba7e8953746b2cf9d6b1432c2cfb69564aba21c21b90a04bc48768
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-review/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:ae505837361feba055abe53e00a14c0e33f1929f2caf1ca5ed0ad624370f82d9
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-review/references/good-tests.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
-- kind: project-relative
-  target: agents
-  value: .agents/skills/kerpo-unit-review/references/mocking.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  - local-bundle
-  active_owner: local-bundle
-  content_hash: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
 - kind: project-relative
   target: claude
   value: .claude/agents/kerpo-skill-author.md
@@ -3770,6 +2113,225 @@ deployments:
   content_hash: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
 - kind: project-relative
   target: legacy
+  value: .agents/skills/kerpo-aggregate-benchmark/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:0f764e20608cbad0d222f1a7989703daf9388d0dcc863a46984f5eb4705e22a5
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-aggregate-benchmark/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-aggregate-benchmark/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c5d382c41a840445dc71742fa71ef6af4e60d7404f8f24b282e8e9c615e54e17
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-aggregate-benchmark/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-benchmark/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:69062e76f9d01641135ab9293c055d62775dfd812a2a6127e7b9b8e6caedbe6f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-benchmark/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-benchmark/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:dc059b3393520c60933ac760b4ff279b7d43b1de4cb33877aa4b344517d0b4b0
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-benchmark/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-grade/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:885b2304bdb485cfabc1328d9c4a532b127c30fcc9a1daabab3dfd41ba968b24
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-grade/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-grade/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:98b4156b5cef7a3ea1f9b9a8d71fba314533efc72226e1179cc1854db5494279
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-run/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:83bf5d4706a5d023d8d659f55c4fc7e976735018bcbe208058314eda728a43ce
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-run/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval-run/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eb8096135469b9e8e06187c89d88a3f6a7344ea2d09717ae66e33aa2799501fd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:5bf81216611b3f2064a3c1a46ae85fd33dd237f4bd58a7e539e46cd1ce67f9a5
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d4a30b17695cb3460dbc805afcfa1ad6fb88c8c4cf2a306357803d327843e8d8
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9dcdff9d47fd9189a2f59d80caf380fa5abd04e261936b8bbeacb41f0eb17e72
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-eval/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-example
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-example/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:178ec74ce01ef94bcb7cef6c6e77276c681746e60ef0b4ab5ebc4e0eab87d591
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-example/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:8bd431aeadb8fb05a28ef1ba2f4550ddec508570611bd77549e57122cabf9879
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-example/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:7aeefac425003d0b102ac9124aa2b7169d6198ef034f53a3d83d7518c168641d
+- kind: project-relative
+  target: legacy
   value: .agents/skills/kerpo-example/evals/trigger-results.json
   runtime: null
   scope: project
@@ -3778,6 +2340,466 @@ deployments:
   - local-bundle
   active_owner: local-bundle
   content_hash: sha256:6492412270cc87a68094586e955f95830e8b780276432be4ec1c99113649cb85
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-example/references/context.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9bf3df0c2ac3001da5429f15b999ac1b5c54e2499c0675d4e76ddc60cdaa4de0
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-content-policy-learn/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a9130c455daa1d33580f756921275fb88e16ab573da178f29eb50c1a77e3db91
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-content-policy-learn/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:869d7624a22cc577b2bd4ddd6fcc31c821c4b2a670abcdc4297282f00b1a7c12
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-content-policy-learn/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a6abe9e69f15ceca74072a577e69a3a72c2a0a62304245a486297b1c18d47193
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-content-policy-learn/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4dcd536382f96d921f8e4ac89b88b542ef783aaea1bed68aba6735e004a46d75
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:852784ef98b75cb79821d9786bda562423de079157b8586fe817fe4f077cfa20
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ed8bfbe3eb132d63bf0d7fc18e428a9f5d3cf79f4f6750b31af2a903050b99a8
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:2e1523994fdc5f09d07c8b34a9d94ecfbb0a05fcb3f351b93c39991f35ab91ff
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:1e4a7a5b9df355e8599c6ef98b5d4d72467b766df6993efe8f5054f192d6d1a7
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eac0c83383ab6844bb41888161fc4a39557bc999ab57a95ea56e7ffb88c43eb8
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours/dependabot.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4899e1e2c0d31ff6fa06bf24d8c2b2c5a83b314009fc6e01e06fb0c4ad5540fd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/references/flavours/renovate.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:17249cf41b0566e1f2e834d665ddd72d8daa2ba14c517c89f2d8e9d70835a901
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/references/migration-analysis.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:080a9adf262f6e262b62456ebd97eb8ea477685178ccc1d38a6f5ef0ba424b50
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-dep-bot-pr/references/safety-policy.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4832f0d2174b2ead3b3c8372e93772684d99e95710b7aff684cf1af751692b11
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-assign/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:42ed75fb7577273e057f07de85eb8e85572e3ab7149025358d2ed9066448705c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-assign/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d93da9a4c3bff2ce258a3c5ef1b81bb6daca8fe4ee1383708a4ba22df767b0b2
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-assign/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eddd60d32bd222fb0542be8391f332a1a3056d462e88b1812c0ed946f907efdd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-done/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:6b39271e79e4fed3f97b2a01221bfb37919222c1861772d428b13a018c7561b1
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-done/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:322fd8a53ee86d7f7af7277fad438776e578689fa93f47a72e1f2e32efa14576
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-done/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:0cc77dd06b23aa07bd11dc9528e498b88d3994ac3cb5035af77a77bb5c570b2a
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-done/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:8773bcc09e0d5cad301ccdd236d60e6c04681df1a048880cbd8f115295a8650f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-done/references/format-discovery.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:de66ed4a4ddfe67ef11734d3e5f49843302691576691a097be0ba7a2996c2bf5
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e14b96c3c2bf405560b0795ba5a99e365c5c1490edb0128345095107914f9aa9
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:7387b7c3e916c620598e0b77c061c7b56069490a40214284534ce27aa41ceb25
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e8125f67f55ddda5aea4a866acd4e24958f7f08a5714d36a0ada606fa0b01c3c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:6aa4f903d1b941da78c0b1df2c4bec53e48b02063ae7dd5d62cb4cd36d656a8a
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-duplicate-conflict-finder/references/duplicate-matching.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:43d497505a329857c27ae2b73f40e8585bb7ff7ae569d011a326a79823e69f57
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-start-work/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9e390ac2ecb77c9415806bd442c3db2859f1c3c32c1fd62c322d04b92b29eb36
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-start-work/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:09791b357904cf67dea46c373c8f8a87f4dea6ac237713f3049ddb66ddc994bc
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-start-work/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:379041aff3157944bf43c16c0c0c9d6620c0a3b458852e712071ae85b60df69d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-issue-start-work/references/conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-checklist-maintain/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:65d10f34f105359265d053d19a11d8d4b0da8c3eea4ef2389294db98206c45f3
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:bec8e4715951eeb9c775aa034cecb27cc6e538017dba8740aeefc98d06dce3bd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:13ffdaac615b6cc00903ec1c0442fdb3005378cb6af9784d240c8ed788ad1377
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-checklist-maintain/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ba87dcc790a4ad4501f026b110066ea0a6281972e3b04285c38b3d815252b082
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-checklist-maintain/references/checklist-evidence.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e9c86ca41fff1b0c6c73bf53a314349db2c94218dd128c995b79c48983a23516
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-implementation-notes/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:5087187da12055434e34d981ae0153c94e08ba1136142303b2d8beb874e179e9
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:14e003590dcd4e67261b4d09d3d5bc87c85e504e6d4894e8d5e116bbdb956023
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ef6fd861629319b435c47675db7c94b28f1974a6515f991a17e68a6322d7e048
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-implementation-notes/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:5e53467818c6f97f52ee5e4ff4632e196626bdf80bcfadc720b0da15fb912b1f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-implementation-notes/references/implementation-story.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:5ce1b08df7862b58986d7511d6c3c9d7f045c389dc2779688af63519503965fe
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-issue-links/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:92d0d32d3fa6c2b87d631b627349550f99dc1a22997c1c4a6f86ee873a3a2d6e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-issue-links/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:dd774f4f2aef5bcb8baf0e84277a451ecdb2c93158c90f568c739567fdfef4a6
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-issue-links/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:1605df2747d2296b5ae9034c7f203e30f471f64e261e4e0304f15f67890dcb82
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-issue-links/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:774dc8537533579eb6724d6478deed46ed4c3ac93cd362de9ea20fd35b67f579
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gh-pr-issue-links/references/linking.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ab72a0ef31e2228880f76d4ee5d2ae63190f125d6b65b201378692e60a11f91d
 - kind: project-relative
   target: legacy
   value: .agents/skills/kerpo-gha-action-library/SKILL.md
@@ -4130,6 +3152,845 @@ deployments:
   content_hash: sha256:dddec56debc84ca43e378fe8df80147076c2f3990229c7352c2c515667ef7ad1
 - kind: project-relative
   target: legacy
+  value: .agents/skills/kerpo-git-branch-create/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:0aa215b0b0632f56765f05fd34cf69595c26dbc4f46e747a2300a9233e3eba97
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-branch-create/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e5e390573345332ec62bb3ffe8a6770825f9c33aa71bbf79d710f24c0642d98f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-branch-create/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b131577470bb107bac2b651e223b773918b60cb8e12f42184f3dc3fbd3b0a50f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-branch-create/references/conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-context/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:1633ee6293b6b2e92891dca9af6cba454734f917997fe9acbd86a21d88ec5c40
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-context/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e186abf218131804a4d9ae83f52db35ecff7ec2e98388d4712cd10dcfc8247de
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-context/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d1517862fb7f2041ac63ea6ed4ed0fed0d329409a44c562b94ad0aad1843158d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-status/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:41360c409909bc5c04780b59c61e52a01337e2944c60dde10745660766ab69d4
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-status/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:05c8e1dc8fb1d41bc0704dc9f5d452dd748c08cb79d8a1c5051e15862f152b29
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-status/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c056c5e5adc7fb87dede55eafe767f3c672aaebb2d643a9165e0eb9c19bc052a
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-add/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c313b8d2f663d6e226dd8377eb3097656fbbe7c8e00bd78a6fbcb6a8ac42b036
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-add/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c06659625a1519d52966a78729ca7b7ee5ed86ac7cefc5f61cf6a51d390d44fe
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-add/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:fdd56277ed2fd2cc9f6c254f627a9d8e30bd1ae894bb693c62a850d76f802f94
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-add/references/conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-clean/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-clean/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e83d0c1306e9b5f8cb7f3c8e00f8c118246375424dfe9f1b12ccc62297ece8a5
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-clean/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b39bcf76af2f3e46bce95821b7b467eeaed4750d350529a0b7273189868c3e33
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-clean/references/conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-clean/references/safety.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d2ef7e3490bf9d09420c850df656370074d3e79a5acbdab974f5328396483b46
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-enter/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:af6747fecca2fb5286a4280de8062dcf7d05983900ca2b99938e757e1cf3db7c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-enter/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:3fa35cabdce8b2b77fbcc57263e2a04723aa78ecd9164cfdb4ada117a53432fe
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-enter/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e01cb5439356e720306ca0d35e1df61a68d803f50210a603635eb9dc40ae8d06
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-enter/references/conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-git-worktree-enter/references/cursor-enter.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b1a1b52ed05f7560a725343611c1a69f3b0efffcc82542346cd7acb25c8c6c19
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gl-content-policy-learn/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a6e2a26c2b3f0d7fcc6ae21369ec7a6579c41cfd6bf85171c74227898ee561be
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gl-content-policy-learn/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e410fff54bd74d02f0e45b23c3bbd145ce7e8730d736eda3ca94ff2ce83349d4
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gl-content-policy-learn/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:1a70f80eabda1815602a81a04caca649e088009bbc1f3abe89a05bec7275f21d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-gl-content-policy-learn/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:056426e199caccfd8736e5111ce2fb0505e8f73678cc62661f1474ef49959587
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-grade-eval/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:5eb6ee546905a6fbba4d41d60deb4beaf2bb08939c2a6f945f22c0961d9a7e6c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-grade-eval/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-grade-eval/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:58e1cf21cd94b1b492b461af3dbe1ecf428e9db9343495dfe1410e0c89e00f84
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-grade-eval/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:3b36cfd9df9a4309a67ba8d922f7206485f03b7018d1261b58a095563e289beb
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c0501c1b5a808c313392a28b7159108bcb6b275f7891d47b0acf52c49a888351
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a7761d08c53ea5c4a10afbf1039a3e637e52676a65e53d38f639ab23e042ec8d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/references/reserved-mise-commands.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/references/scaffold.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:7de686ae09b9f776d773c8a7277e565f5d8f10fd81ae7523c7c293a4c8582098
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-create/references/task-conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4c7d47a12818e8af8b6afb37aacd6bdab3bd2092c69090e10e78185ba67a4247
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b3b394960498156a01b2f7621aefedf86b726f05e068b97c1da540132c1a75d3
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:212b6d883172e6cd4adfa99c8030b2a6d6ce8b7eab27294a71c15f432c699aae
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/references/refactor-playbook.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:89f3857e575dc7dd9419e8eef2962168eb2bbdaf357a0592893c91e0afb88c7d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/references/reserved-mise-commands.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-refactor/references/task-conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:e3a3810a744a54c5d569b81581c4cb17062f62c3bb8243a7bba1b7c137384fdd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d1e44d78e12df27feb2c244b8286e7bbcbc1993304da05d99220b34e34d5ff79
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c9afd3689d88bfe86c5d493d3d5dda4c15496ce4879dd273e4f8ac906ca45785
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/references/reserved-mise-commands.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:07efcedf117d3e1bda7dd3e415370249aa33ecd9045c1554c012b9d33af78384
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/references/task-conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:eec7d96aa7c3cfd05032e760923c412381d53e6b3aaeb85401a128678f47aaed
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-mise-task-validate/references/validate-rules.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b7059353b46ebfd6927bfcef76a64974bcf313e7627a96f2a45c054efa97ac54
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-eval-case/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:6f06141205cecadfc2c848862116523f1f0c4f63aa0ee0b4e42c3c26e0fc0f27
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-eval-case/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-eval-case/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c6ace2f7e2c8f9810b7dd279e1bb261416fcf44de3786f2f5d02f1694a602255
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-eval-case/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-skill-evals/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:2938880f4f400434e9a7be5263ce3e21b84c55f0d52ba83522316a0595a8f80e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-skill-evals/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:3f8ade93a866abe869e6f4b61cb6eeec4fdc735efc0bb5622cbac9332a69d4cb
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-skill-evals/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:0b0b14180996b4a2884e5085e1104a3f76b11ac55f885e845ffb6e25920a2de2
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-run-skill-evals/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c62e5c8513d402d80bc5ee3719883f2dc855931a89f34bcf5a10dfba0d2feb22
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-conflicts/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:6811c0004f7164bdcea280d1c977838b52768c312d67e70bc54ec42f9f95d84e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-conflicts/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c9e1d2fcc5fc8cfd08433dfd1e42a3e8d438dca42d0d5fde69f4a4387e7b8a35
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-conflicts/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d082197d88a3f4ae9dcb7752a7c3122ef75c52df15dc45d58a46b36bb20440aa
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-conflicts/references/kerpo-domains.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:2977209169af853c41fef6eb482569a4b634b5e755d52bfdb0cd45f323d7b124
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-benchmark/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d370336d23e227f7ad59141931cf491cf9ee80633a9d3017fcd85986c1561366
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-benchmark/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-benchmark/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:7de1c5d6314d4e9a2c438ba08a6d4ff87ae8772fde6e10bad6474e1b3734cffd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-benchmark/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-grade/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:6d7d78cb1dd80056fd61c6c24e1f360c1056c38d1e1887ebfdeb1f9bd59060c9
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-grade/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:baf9baf2855389471ade50e88f0a54f06786273d75615f0edeb92a71fba1904e
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-grade/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4462cba9d6686d9e1d4e0d05fb6b1be23d6df498e7b599d7c13fe6f895aa94e1
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-run/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a425ba9042cde0645910f4154b0a1879433f92a3b110bf96ba1fb2b32de88413
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-run/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:48f80eac53856fa9683d4981bffc1717a2cc96bbb1b82df87dd01ab3de8e33ec
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval-run/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:996afa9dce6a746b12767a29f5e041fba4b6cdffc0b1c81423a389f7a94bcaaa
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4c802f039bbfaed4597457b6fc743930ec258a68b378b02b775c37d84f63403b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d4a30b17695cb3460dbc805afcfa1ad6fb88c8c4cf2a306357803d327843e8d8
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:87bb34d8ecd8f669af8057b9c2a2897aa79edc4b19622fae6079a5d88690c1fd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-eval/references/eval-workspace.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:f0ae0e8e2d003a561ab6af8966425887be66ae9880d2023835ccb83b59e8b58b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-from-script
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-from-script/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:b2c0ebf9bc41ea065d0136bc7751f383031a783308ae20bfc6837684d1b6f125
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-from-script/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:8d20c7cba5aaf707ab6892b4e8e8e8933a274254b93b3be47f09998ed5ecaeb3
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skill-from-script/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:134da36749b375a64f2f804040e0ebf0fd03519624eecd3cea8f75f418193756
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skills-feedback/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a6c92328f685b3745ec2dc2dd10261d5c1593a59cc4f1a1e602a41f234952759
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skills-feedback/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:4b52e48935ac4d63f1d2e3c04510a867fd2e6ec609e3af88e0393436f3b56572
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skills-feedback/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:15f0e654053927462d3c488b1dd8f396d6231e928b59e9646475f30ac58544ae
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-skills-feedback/references/issue-templates.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:efb1c318daa5ea6d0fb253579c3204c75b22b575bd8288a7b1df6509527fda64
+- kind: project-relative
+  target: legacy
   value: .agents/skills/kerpo-t3code-setup/SKILL.md
   runtime: null
   scope: project
@@ -4178,6 +4039,146 @@ deployments:
   - local-bundle
   active_owner: local-bundle
   content_hash: sha256:c8ed2734c15072f819d322840a5281e884000e36b2ef363664393c372dbcd20b
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:c148f8276e7f2439cb6e8678ca15dd90ebf3c8916827ce7b3d1bfd9294504fb0
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a6ce871a225fc16f655bbfc3b0d158faad36d25f1ad615662d476f7c1561a412
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:a9b1af81ba380987db57c79ea73318907fbc67b4bc2448a239801a73b1efd7fd
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/evals/trigger-results.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ef20350b8136ef98179b3679606429eead3420be3c8b7d1a6bef44156d3c8cd5
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/references/good-tests.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-tdd/references/mocking.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-find-untested-candidates/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:7b963026fd9b52f1c0483d32c56dd9da8b3432969cb310be79db4616e0528775
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-find-untested-candidates/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:158e54487cb4313ffd2fcd0b5ae42d44f6a5aac099312f9976f9e99ce9b1251c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-find-untested-candidates/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:89b701583ba4e85ea2262c1c9da68c24f26a767cc970e8519500863bd1a34bb4
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9febcd56d7915d6a82224a66cc67343d8e51fcc81b02bf351e0c84c7e8da04b0
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-review/evals/eval_queries.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:84e6a419b8ba7e8953746b2cf9d6b1432c2cfb69564aba21c21b90a04bc48768
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-review/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:ae505837361feba055abe53e00a14c0e33f1929f2caf1ca5ed0ad624370f82d9
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-review/references/good-tests.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/kerpo-unit-review/references/mocking.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
 - kind: project-relative
   target: opencode
   value: .opencode/agents/kerpo-skill-author.md
