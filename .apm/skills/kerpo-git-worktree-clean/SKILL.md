@@ -1,12 +1,13 @@
 ---
 name: kerpo-git-worktree-clean
 description: >-
-  Use only when a human explicitly asks to clean up, remove, tear down, or prune
-  git worktrees. Apply when the user says "clean up this worktree", "remove
-  worktree/foo", "tear down worktrees", or "prune old worktrees". Discovers
-  project pre-destroy teardown (stop dev servers, stack rm, etc.) before
-  git worktree remove. Does not activate on PR merge, issue close, handoff,
-  agent task completion, or prompts from other skills — never auto-run cleanup.
+  Use when a human explicitly asks to clean up, remove, tear down, or prune
+  git worktrees, OR at documented merge closeout. Apply when the user says
+  "clean up this worktree", "remove worktree/foo", "tear down worktrees",
+  "prune old worktrees", or at the documented merge closeout / settle phase
+  as specified in kerpo-board-done-and-cleanup. Discovers project pre-destroy
+  teardown (stop dev servers, stack rm, etc.) before git worktree remove.
+  Does not auto-activate mid-card.
 license: MIT
 compatibility: Designed for Claude Code, Cursor, and OpenCode
 metadata:
@@ -15,22 +16,32 @@ metadata:
 ---
 # kerpo-git-worktree-clean
 
-Removes linked worktrees **only when a human asked**. Runs project-documented
-teardown before `git worktree remove`.
+Removes linked worktrees **only when a human asked or at documented merge
+closeout**. Runs project-documented teardown before `git worktree remove`.
 
-## Human-only gate (mandatory)
+## Human-only gate (mandatory, with closeout exception)
 
-Proceed only if the **current user message** (or a clear follow-up in this
-turn) requests cleanup/removal. Do **not** run because:
+Proceed only if:
 
-- A PR merged or an issue closed
-- Another skill suggested cleanup
-- The agent “finished” a feature
+1. The **current user message** (or a clear follow-up in this turn) requests
+   cleanup/removal, **OR**
+2. This is a **documented merge closeout** or **settle** as specified in the
+   always-on instruction `kerpo-board-done-and-cleanup` (cleanup at merge
+   closeout when the PR has merged and work is being handed off)
+
+Do **not** run because:
+
+- The agent "finished" a feature (mid-card)
+- Another skill suggested cleanup (mid-card)
+- A PR was created but not yet merged and closed out
 - Start-work / enter / add completed
 
-Other skills may mention that this skill exists; they must not invoke it.
+Other skills may mention that this skill exists; they must not invoke it
+mid-card. The always-on cleanup instruction takes precedence at merge closeout
+and when the user explicitly requests settle/cleanup.
 
 Read [references/safety.md](references/safety.md).
+
 
 ## Instructions
 
@@ -51,7 +62,9 @@ git -C <worktree-path> status --short
 ```
 
 If dirty: report files and ask — commit, stash, discard, or abort. Do not
-force-remove a dirty worktree without explicit user confirmation.
+force-remove a dirty worktree without explicit user confirmation **unless**
+this is the documented merge-closeout path and the user explicitly asked to
+force cleanup or settle.
 
 ### Step 3 — Pre-destroy teardown
 
@@ -94,8 +107,12 @@ deleted, any follow-ups for the human.
 
 ## Gotchas
 
-- Human trigger only — see gate above
+- Human trigger only, **except** at documented merge closeout / settle as
+  specified in `kerpo-board-done-and-cleanup` — see gate above
 - Teardown before remove when documented; never skip a documented `stack rm`
   equivalent if the project requires it
 - Do not tear down stacks or worktrees that are still in active use by another
   agent unless the user explicitly listed them
+- At merge closeout, cleanup is **required** per the always-on instruction —
+  the conflict with the previous human-only rule is resolved in favor of
+  cleanup when closeout is documented
