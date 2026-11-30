@@ -5,6 +5,8 @@ applyTo: "**"
 
 ## Board cards and session cleanup
 
+See also: `kerpo-agent-hard-limits` for OpenCode agent permission limits, forbidden actions, and role-specific rules.
+
 - Never move a plan.kerpo.org (It's a Plan) card to Done, or any column that means Done. Only Jouni moves a card to Done. Report evidence and stop. Do not close or complete the card "to be helpful."
 - This rule is about the board card, not a GitHub issue. `kerpo-gh-issue-done` may close a GitHub issue only when Jouni explicitly asked for that closeout.
 - Do not claim the work is finished at merge. Each project defines its own Done/release definition as specified in that project's skills and AGENTS.md. Follow the project's own Done/release path (e.g., for Robot Framework Hub: release gate green + `vX.Y.Z` retag landed; for Vercel projects: production deployment, not Preview). A green PR gate, successful merge, or container image tag are necessary earlier links, not Done.
