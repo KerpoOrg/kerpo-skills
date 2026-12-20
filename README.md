@@ -134,11 +134,18 @@ every session, not only when a matching file is open.
 | Harness | Source of the rules |
 | ------- | ------------------- |
 | Claude Code | `.claude/rules/` (project install) or `~/.claude/rules/` (user install) |
-| Cursor | `.cursor/rules/*.mdc` (project install) |
-| OpenCode | Not loaded from `.opencode/`; OpenCode reads `AGENTS.md`. Use the user-level install (`apm install -g`), or run `apm compile` in the project to merge the instructions into `AGENTS.md`. |
+| Cursor | `.cursor/rules/*.mdc` (project install) or `~/.cursor/rules/` (user install) |
+| OpenCode | `AGENTS.md`, written by `apm compile -t opencode` in the project root |
 
-A consumer repo that only installs at project scope has **no** OpenCode
-coverage of these rules until it does one of the above.
+OpenCode does not read these rules from `.opencode/` or from a global install.
+`apm install -g` stages the instructions, but `apm compile -g` does not write
+them to the user-level `AGENTS.md`. So an OpenCode session only gets the rules
+after you run `apm compile -t opencode` in that project (it writes `AGENTS.md`
+and includes both rules). A consumer repo that installs at project scope
+without compiling has **no** OpenCode coverage of these rules.
+
+Re-run `apm compile -t opencode` after each `apm install`, because the compiled
+`AGENTS.md` is generated and will not update on its own.
 
 ## Agents
 
