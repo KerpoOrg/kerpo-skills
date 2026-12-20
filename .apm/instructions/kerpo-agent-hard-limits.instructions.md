@@ -1,6 +1,7 @@
 ---
 description: OpenCode agent permission limits for all agents (OPS-11 phase 1)
 applyTo: "**"
+alwaysApply: true
 ---
 
 ## OpenCode agent hard limits

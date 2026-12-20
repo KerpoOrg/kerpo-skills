@@ -1,6 +1,7 @@
 ---
 description: Never move plan.kerpo.org cards to Done; clean the worktree harness on settle
 applyTo: "**"
+alwaysApply: true
 ---
 
 ## Board cards and session cleanup
@@ -14,7 +15,7 @@ See also: `kerpo-agent-hard-limits` for OpenCode agent permission limits, forbid
 - When Jouni says clean up / settle / wipe, or when closing out merged work for this worktree, wipe this checkout only, in order:
   1. Stop services and teardown: `docker compose down --volumes --remove-orphans` for this id (or the project's documented teardown command); delete leftover containers / volumes / networks; stop services; clear any project-specific session markers.
   2. Prove the harness is gone: filtered `docker ps -a` / `volume ls` / `network ls` for this id must be empty.
-  3. From the primary repo: `git worktree remove <path>` (`--force` only if dirty and cleanup was asked or this is merge closeout), then `git worktree prune`.
+  3. From the primary repo: `git worktree remove <path>`, then `git worktree prune`. If the checkout is dirty, stop and show Jouni the uncommitted changes (`git status --short`); use `--force` only after Jouni explicitly approves discarding them. Asking for cleanup, or merge closeout, does not by itself approve discarding uncommitted work. A clean checkout needs no approval.
   4. Prove the worktree is gone: path absent and not in `git worktree list`.
   5. Delete a local branch only if asked; never force-delete remotes unless asked.
 - Forbidden: leaving "resume-safe" volumes or the worktree "just in case"; `compose down` without `--volumes` on cleanup; claiming cleanup finished without both proofs; leaving trash for Jouni; deferring cleanup to the next session.

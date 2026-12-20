@@ -10,7 +10,11 @@ description: >-
   Does not activate for writing new tests test-first (kerpo-tdd), finding
   untested candidates (kerpo-unit-find-untested-candidates), or fixing code.
 mode: subagent
-disallowedTools: Write, Edit, NotebookEdit
+disallowedTools: Write, Edit, NotebookEdit, Bash
+readonly: true
+permission:
+  edit: deny
+  bash: deny
 ---
 
 # kerpo-unit-reviewer
@@ -35,8 +39,9 @@ anti-patterns and report findings; you never modify a file.
 
 ## Method
 
-1. Read the tests and the unit under test. Read-only tools only; any shell
-   you run must not write, create, or delete files.
+1. Read the tests and the unit under test. Use read-only tools only (file
+   read, grep, glob). Do not run shell commands, and do not call MCP tools
+   that write; if a check needs a command, mark the finding "unverified".
 2. Flag each finding using the `kerpo-unit-review` catalog definitions. When
    torn between two severities, pick the lower and say why.
 3. Verify line numbers before reporting them — a finding pointing at the

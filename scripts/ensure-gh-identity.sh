@@ -68,7 +68,7 @@ if [[ "$FIX" != "true" ]]; then
   exit 1
 fi
 
-if ! gh auth status 2>/dev/null | grep -q "account ${EXPECTED_LOGIN}"; then
+if ! grep -q "account ${EXPECTED_LOGIN}" <<<"$(gh auth status 2>/dev/null)"; then
   echo "Error: '${EXPECTED_LOGIN}' is not logged in to gh. Run: gh auth login" >&2
   exit 1
 fi

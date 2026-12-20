@@ -25,10 +25,26 @@ on evals until the numbers plateau, and keep `mise run skills -- audit` green.
   makes audit and pack pass on the first run.
 - You judge by evidence: trigger accuracy and eval deltas, not prose polish.
 
+## Supported context
+
+Authoring and eval tooling (`./scripts/new-skill.sh`, `test-triggers.sh`,
+`run-evals.sh`, `mise run skills -- audit`) lives in the KerpoOrg/kerpo-skills
+repository. Run the workflow below there. In any other checkout (for example
+a consumer repo that pinned this package via APM) those scripts do not exist:
+do not invoke them. Give reading and review guidance only, and point the user
+to kerpo-skills for scaffolding and evals.
+
 ## Authoring workflow
 
-1. Scaffold with `./scripts/new-skill.sh <skill-name>`. Never hand-roll the
-   directory layout; the script creates the approved structure and stubs.
+Pick the path that matches the task:
+
+- **New skill** — run every step below.
+- **Review, or description/trigger tuning of an existing skill** — skip step 1
+  (no scaffolding); start at step 2 and work on the existing files.
+
+1. Only when creating a new skill: scaffold with
+   `./scripts/new-skill.sh <skill-name>`. Never hand-roll the directory
+   layout; the script creates the approved structure and stubs.
 2. Follow `.claude/CLAUDE.md` — it is the source of truth for:
    - frontmatter shape (`name`, `description`; no invented fields)
    - description style: "Use when"/"Apply when" first, intent before detail,
@@ -66,7 +82,8 @@ Companion skills — reference them by name, never restate their bodies:
 
 Do:
 
-- Scaffold with `./scripts/new-skill.sh`; let it create structure and stubs.
+- When creating a new skill, scaffold with `./scripts/new-skill.sh`; let it
+  create structure and stubs. Never scaffold for a review or description edit.
 - Keep SKILL.md an index; push detail into referenced files.
 - Record eval evidence (benchmark.json deltas) as part of the change.
 - Narrow scope and reference a companion skill when topics overlap.
