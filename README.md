@@ -134,7 +134,7 @@ every session, not only when a matching file is open.
 | Harness | Source of the rules |
 | ------- | ------------------- |
 | Claude Code | `.claude/rules/` (project install) or `~/.claude/rules/` (user install) |
-| Cursor | `.cursor/rules/*.mdc` (project install) |
+| Cursor | `.cursor/rules/*.mdc` (project install) or `~/.cursor/rules/` (user install) |
 | OpenCode | `AGENTS.md`, written by `apm compile -t opencode` in the project root |
 
 OpenCode does not read these rules from `.opencode/` or from a global install.
