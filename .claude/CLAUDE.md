@@ -86,12 +86,16 @@ Evals use free OpenCode Zen models (`mise` pins `opencode`; run
 ```bash
 apm pack                              # creates build/kerpo-skills-x.y.z/
 apm install build/kerpo-skills-x.y.z # deploys to this project (project scope)
-mise run skills -- install --global  # deploys to user scope (~/.claude, ~/.agents, ~/.config/opencode)
+mise run skills -- install --global  # deploys to user scope (~/.claude/skills, ~/.agents/skills; OpenCode user skills go to ~/.agents/skills)
 ```
 
 Targets: `claude`, `cursor`, `opencode` (declared in `apm.yml`). Cursor and
 OpenCode read `.agents/skills/` (converged path); Claude reads
-`.claude/skills/`; at user scope OpenCode reads `~/.config/opencode/skills/`.  
+`.claude/skills/`; at user scope APM deploys OpenCode skills to
+`~/.agents/skills/`. OpenCode also reads `~/.claude/skills/` and leftover
+`~/.config/opencode/skills/`; a leftover native copy wins for the same skill
+id.
+
 `apm install` without an argument installs only external `dependencies.apm`
 dependencies.
 

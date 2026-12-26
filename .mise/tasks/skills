@@ -6,7 +6,7 @@
 #USAGE cmd "evals" help="Run output quality evals for all skills (needs opencode CLI)"
 #USAGE cmd "triggers" help="Run trigger accuracy tests for all skills (needs opencode CLI)"
 #USAGE cmd "install" help="Pack and install skills locally (claude + cursor + opencode)" {
-#USAGE   flag "-g --global" help="Install to user scope (~/.claude, ~/.agents, ~/.config/opencode) instead of this project"
+#USAGE   flag "-g --global" help="Install to user scope (~/.claude/skills, ~/.agents/skills; OpenCode user skills go to ~/.agents/skills) instead of this project"
 #USAGE }
 #USAGE cmd "uninstall" help="Remove deployed kerpo-* skills (destructive)" {
 #USAGE   flag "-y --yes" help="Confirm destructive uninstall"

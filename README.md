@@ -35,17 +35,41 @@ This adds the package to your project's `apm.yml` (commit it and
 ### Install globally (user scope)
 
 Install once into your home folder and the skills are available in every
-project:
+project. On a clean machine:
 
 ```bash
 apm install -g KerpoOrg/kerpo-skills
 ```
 
-| Harness | Global location |
-| ------- | --------------- |
+| Harness | Global location APM writes |
+| ------- | -------------------------- |
 | Claude Code | `~/.claude/skills/` |
 | Cursor | `~/.agents/skills/` |
-| OpenCode | `~/.config/opencode/skills/` |
+| OpenCode | `~/.agents/skills/` |
+
+OpenCode also reads `~/.claude/skills/` and any leftover
+`~/.config/opencode/skills/` copy from an older install. A leftover native
+copy in `~/.config/opencode/skills/` wins over `~/.agents/skills/` for the
+same skill id. Leave unmanaged leftovers in place, including Claude-only
+copies and an edited `~/.config/opencode/skills/` skill.
+
+A full global install reconciles every package in `~/.apm/apm.yml`, not only
+the package named on the command line. This package declares no MCP servers.
+A machine that also has `rfhub-skills` can still fail if Cursor already has a
+different `rf-hub` MCP connection. APM preserves that user connection;
+neither `--force` nor `--frozen` takes ownership of it. Leave the existing
+Cursor connection alone. When a full global install fails on that collision,
+update the skill files and skip MCP wiring:
+
+```bash
+apm install -g --only apm KerpoOrg/kerpo-skills
+```
+
+An older user-scope install that has no APM 1.x deployment receipts can fail
+with `no trustworthy local deployment baseline`. APM's recovery is to move
+the named files aside and reinstall. On one workstation the one-time recovery
+was `--force`. `--force` is not the default consumer install command. After
+receipts exist, later updates should not need that recovery.
 
 ### Update
 
@@ -54,8 +78,13 @@ apm install -g KerpoOrg/kerpo-skills
 apm update KerpoOrg/kerpo-skills && apm install
 
 # user scope
-apm install -g KerpoOrg/kerpo-skills --update
+apm update -g
+# non-interactive user-scope update:
+apm update -g --yes
 ```
+
+`apm install -g ... --update` is the deprecated alias for a user-scope
+update.
 
 ### Install only a subset
 
@@ -136,17 +165,18 @@ every session, not only when a matching file is open.
 | ------- | ------------------- |
 | Claude Code | `.claude/rules/` (project install) or `~/.claude/rules/` (user install) |
 | Cursor | `.cursor/rules/*.mdc` (project install) or `~/.cursor/rules/` (user install) |
-| OpenCode | `AGENTS.md`, written by `apm compile -t opencode` in the project root |
+| OpenCode | User: `~/.config/opencode/AGENTS.md` (or `$XDG_CONFIG_HOME/opencode/AGENTS.md` when `XDG_CONFIG_HOME` is set) after `apm compile -g`. Project: `AGENTS.md`, written by `apm compile -t opencode` in the project root |
 
-OpenCode does not read these rules from `.opencode/` or from a global install.
-`apm install -g` stages the instructions, but `apm compile -g` does not write
-them to the user-level `AGENTS.md`. So an OpenCode session only gets the rules
-after you run `apm compile -t opencode` in that project (it writes `AGENTS.md`
-and includes both rules). A consumer repo that installs at project scope
-without compiling has **no** OpenCode coverage of these rules.
+OpenCode does not read these rules from `.opencode/`. After a global install,
+`apm install -g` stages the instructions. Run `apm compile -g` to write
+`~/.config/opencode/AGENTS.md`. A hand-authored file at that path is left
+alone. Project-scope `apm compile -t opencode` stays the per-repo path: an
+OpenCode session in a consumer repo that installed at project scope without
+compiling still has **no** OpenCode coverage of these rules.
 
-Re-run `apm compile -t opencode` after each `apm install`, because the compiled
-`AGENTS.md` is generated and will not update on its own.
+Re-run `apm compile -t opencode` after each project `apm install`, and
+`apm compile -g` after adding or removing global packages, because the
+compiled `AGENTS.md` is generated and will not update on its own.
 
 ## Agents
 
