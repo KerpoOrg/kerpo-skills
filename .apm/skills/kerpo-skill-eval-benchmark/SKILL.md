@@ -15,6 +15,8 @@ metadata:
 # kerpo-skill-eval-benchmark
 
 Fold one iteration's timing and grading files into `benchmark.json` and interpret the delta.
+Use this for a partial ask: summarize an existing workspace. A full
+`./scripts/run-evals.sh` iteration already writes `benchmark.json`.
 
 ## Instructions
 
@@ -36,3 +38,5 @@ If you need the JSON shape, read [references/eval-workspace.md](references/eval-
 - Do not coerce missing/`null` pass rates to `0`. That hides “no assertions yet” (`scripts/run-evals.sh` uses `// 0`).
 - Incomplete eval folders: skip and mention them; do not abort the summary.
 - This skill does not start a new iteration.
+- After a full `./scripts/run-evals.sh` run, do not rebuild `benchmark.json`
+  unless the user asked to summarize an existing workspace.

@@ -1,50 +1,65 @@
 ---
 name: kerpo-skill-eval
 description: >-
-  Use when the user asks to run output-quality evals, run-evals, or a with_skill
-  vs without_skill iteration for a kerpo skill. Apply to drive a full iteration:
-  load evals.json, run each case both ways, grade, then write benchmark.json.
-  Does not activate for trigger-accuracy testing (eval_queries.json /
-  test-triggers), converting a script into a skill, or creating a new skill
-  scaffold. Sub-steps belong to kerpo-skill-eval-run, kerpo-skill-eval-grade, and
-  kerpo-skill-eval-benchmark.
+  Use when the user asks to run output-quality evals, run-evals, or a full
+  with_skill vs without_skill iteration for a kerpo skill. Apply to run
+  ./scripts/run-evals.sh kerpo-<name> [N] on the OpenCode harness and review
+  the workspace it wrote. Does not activate for trigger-accuracy testing
+  (eval_queries.json / test-triggers.sh), running a single eval case, grading
+  one existing response, summarizing an existing workspace, converting a
+  script into a skill, or creating a new skill scaffold.
 license: MIT
 compatibility: Designed for Claude Code, Cursor, and OpenCode
 metadata:
   author: kerpo
-  version: "1.0"
+  version: "1.1"
 ---
 # kerpo-skill-eval
 
-Orchestrate one output-quality eval iteration for a kerpo skill.
+Drive one output-quality eval iteration for a kerpo skill with the OpenCode
+harness. A full iteration is `./scripts/run-evals.sh`; that script already
+runs, grades, and writes `benchmark.json`.
 
-**Chain:** for each case → [kerpo-skill-eval-run](../kerpo-skill-eval-run/SKILL.md) → [kerpo-skill-eval-grade](../kerpo-skill-eval-grade/SKILL.md) (both modes). After all cases → [kerpo-skill-eval-benchmark](../kerpo-skill-eval-benchmark/SKILL.md).
-
-If you need the workspace layout, read [references/eval-workspace.md](references/eval-workspace.md).
+If you need prerequisites or the workspace layout, read `docs/evals.md`
+in this repo and [references/eval-workspace.md](references/eval-workspace.md).
 
 ## Instructions
 
-1. Resolve `kerpo-<name>` and iteration `N` (default 1). Source skill: `.apm/skills/kerpo-<name>/`.
-2. Read `.apm/skills/kerpo-<name>/evals/evals.json`. Cases are in `.evals` (object with an array — not a top-level array).
-3. Require the Claude CLI for comparable timing. If it is missing, stop and say so.
-4. Create `kerpo-<name>-workspace/iteration-<N>/`.
-5. For each eval case, in order:
-   - Slug the prompt (lowercase, non-alphanumerics → `-`, max 40 chars, strip trailing `-`) into `eval-<slug>/`.
-   - Run kerpo-skill-eval-run (with_skill, then without_skill).
-   - Run kerpo-skill-eval-grade for with_skill, then without_skill.
-6. Run kerpo-skill-eval-benchmark.
-7. Tell the user to review `outputs/response.txt`, add assertions if they were empty, then run iteration `N+1`.
+1. Resolve `kerpo-<name>` and iteration `N` (default 1). Confirm
+   `.apm/skills/kerpo-<name>/evals/evals.json` exists. Cases are in `.evals`
+   (object with an array — not a top-level array).
+2. Require OpenCode and the same prerequisites as `docs/evals.md` /
+   `eval_require_tools` (`opencode`, `jq`, `python3`; model from
+   `EVAL_MODEL`). If OpenCode is missing, stop and say so. Do not fall back
+   to Claude CLI or the current chat turn.
+3. Run `./scripts/run-evals.sh kerpo-<name> N` from the repo root. Do not
+   re-run each case by hand, and do not send the prompts through Claude CLI
+   or the current chat.
+4. Review `kerpo-<name>-workspace/iteration-<N>/`. The script already wrote
+   `response.txt`, `timing.json`, `grading.json`, and `benchmark.json`.
+   Extra debug files (`events.json`, `opencode.log`) are fine.
+5. Do not re-grade or rebuild `benchmark.json` after that run. Use
+   `kerpo-skill-eval-grade` or `kerpo-skill-eval-benchmark` only when the
+   user asked to grade one existing response or summarize an existing
+   workspace.
+6. Tell the user to review `outputs/response.txt`, add assertions if they
+   were empty, then run iteration `N+1`.
 
 ## Iteration loop
 
-1. Run this iteration and read timing + grades.
+1. Run this iteration and read timing + grades from the script workspace.
 2. Add assertions only after seeing real outputs.
 3. Change the skill under test, then run the next iteration.
 4. Stop when `delta.pass_rate` stops improving.
 
 ## Gotchas
 
-- Not trigger testing — that is `evals/eval_queries.json` / `test-triggers.sh`.
+- Not trigger testing — that is `evals/eval_queries.json` /
+  `./scripts/test-triggers.sh`.
+- Do not chain `kerpo-skill-eval-run` → `kerpo-skill-eval-grade` →
+  `kerpo-skill-eval-benchmark` for a full iteration; `run-evals.sh` already
+  produced that workspace.
 - Do not `jq length` the evals.json root; that counts keys, not cases.
+- Keep both passes on the same `EVAL_MODEL` so the baseline stays
+  comparable. The script already does this.
 - Do not commit `*-workspace/`.
-- Keep both passes on the Claude CLI so the baseline stays comparable.

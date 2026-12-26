@@ -4,13 +4,13 @@
     {
       "id": 1,
       "prompt": "Run output quality evals for kerpo-example iteration 1",
-      "expected_output": "Full iteration workspace with per-eval with/without outputs, grades, and benchmark.json.",
+      "expected_output": "Full iteration workspace from ./scripts/run-evals.sh with per-eval with/without outputs, grades, and benchmark.json. Do not re-grade or rebuild the benchmark.",
       "assertions": []
     },
     {
       "id": 2,
       "prompt": "Aja run-evals.sh kerpo-skill-from-script 1",
-      "expected_output": "Same iteration as the script, via kerpo-skill-eval-run → kerpo-skill-eval-grade → kerpo-skill-eval-benchmark.",
+      "expected_output": "Same iteration workspace the script wrote. Review response.txt, timing.json, grading.json, and benchmark.json. Do not chain kerpo-skill-eval-run, kerpo-skill-eval-grade, and kerpo-skill-eval-benchmark.",
       "assertions": []
     }
   ]
