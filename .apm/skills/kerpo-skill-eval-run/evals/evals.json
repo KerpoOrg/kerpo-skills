@@ -4,13 +4,13 @@
     {
       "id": 1,
       "prompt": "Run eval case 1 for kerpo-example with_skill and without_skill into iteration 1",
-      "expected_output": "response.txt and timing.json exist under both with_skill and without_skill.",
+      "expected_output": "response.txt and timing.json exist under both with_skill and without_skill, produced by the OpenCode isolation harness on the same EVAL_MODEL. Do not grade.",
       "assertions": []
     },
     {
       "id": 2,
-      "prompt": "Execute this single eval prompt twice, once with the skill path and once without",
-      "expected_output": "Two timed runs; skill loaded only on the first pass.",
+      "prompt": "Execute this single eval prompt twice, once with the skill loaded in the OpenCode harness and once without",
+      "expected_output": "Two timed OpenCode runs on the same EVAL_MODEL; skill loaded only on the first pass. No Claude CLI, no --skill-path.",
       "assertions": []
     }
   ]

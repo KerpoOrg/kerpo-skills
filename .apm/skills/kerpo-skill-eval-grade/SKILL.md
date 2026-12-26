@@ -14,6 +14,8 @@ metadata:
 # kerpo-skill-eval-grade
 
 Judge one eval response against its assertions and write `grading.json`.
+Use this for a partial ask: grade one existing response. A full
+`./scripts/run-evals.sh` iteration already writes `grading.json`.
 
 ## Instructions
 
@@ -31,3 +33,5 @@ Grade one mode per invocation.
 - `expected_output` is a hint, not a scored assertion.
 - Empty assertions must stay `pass_rate: null` so benchmark means stay honest.
 - Do not re-run the eval prompt while grading.
+- After a full `./scripts/run-evals.sh` run, do not re-grade unless the user
+  asked to grade one existing response.

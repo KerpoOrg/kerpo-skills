@@ -6,17 +6,25 @@ kerpo-<name>-workspace/iteration-<N>/
 │   ├── with_skill/
 │   │   ├── outputs/response.txt
 │   │   ├── timing.json
-│   │   └── grading.json
+│   │   ├── grading.json
+│   │   ├── events.json          # optional debug (script writes this)
+│   │   └── opencode.log         # optional debug (script writes this)
 │   └── without_skill/
 │       ├── outputs/response.txt
 │       ├── timing.json
-│       └── grading.json
+│       ├── grading.json
+│       ├── events.json
+│       └── opencode.log
 └── benchmark.json
 ```
 
 `eval-<slug>`: prompt lowercased, non-alphanumerics → hyphens, max 40 chars, trailing hyphens stripped.
 
 Gitignored: `*-workspace/`. Never commit.
+
+A full iteration is produced by `./scripts/run-evals.sh kerpo-<name> [N]`.
+Rebuild `benchmark.json` with this skill only when the user asked to
+summarize an existing workspace.
 
 ## evals.json
 
@@ -39,8 +47,10 @@ Read `.evals`. A top-level array is a legacy fallback. Leave `assertions` empty 
 ## timing.json
 
 ```json
-{ "total_tokens": 0, "duration_ms": 0 }
+{ "total_tokens": 0, "duration_ms": 0, "cost": 0 }
 ```
+
+`scripts/run-evals.sh` also writes `cost`. A single-case run should match.
 
 ## grading.json
 
