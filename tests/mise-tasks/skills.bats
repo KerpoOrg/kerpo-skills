@@ -18,6 +18,8 @@ setup() {
 @test "skills install declares global flag" {
   run grep -E 'flag "-g --global"' .mise/tasks/skills
   [ "$status" -eq 0 ]
+  [[ "$output" == *'~/.agents/skills'* ]]
+  [[ "$output" != *'~/.config/opencode'* ]]
 }
 
 @test "skills without subcommand prints brief usage" {
