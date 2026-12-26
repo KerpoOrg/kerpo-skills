@@ -6,7 +6,8 @@ Skills-compatible harness). All skills use the `kerpo-` prefix. MIT licensed.
 
 ## Install
 
-Requires [apm](https://microsoft.github.io/apm/) (the Agent Package Manager):
+Requires [apm](https://microsoft.github.io/apm/) 1.x (the Agent Package Manager).
+Maintainers and consumers both need APM 1.x:
 
 ```bash
 brew install apm          # macOS
@@ -186,7 +187,9 @@ dependencies:
 ## Git conventions
 
 Commit: `apm.yml`, `apm.lock.yaml`, `.apm/`  
-Ignore: `apm_modules/`, `*-workspace/`, `build/`, `.agents/skills/`, `.claude/skills/`
+Ignore: `apm_modules/`, `*-workspace/`, `build/`, `.agents/skills/`, `.claude/skills/`,
+deployed instruction copies (`.claude/rules/`, generated `.cursor/rules/kerpo-*.mdc`),
+and compiled `AGENTS.md`
 
 ## License
 

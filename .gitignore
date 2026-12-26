@@ -10,7 +10,11 @@ mise.local.toml
 # Linked git worktrees (kerpo default)
 /worktree/
 
-# Compiled agents deploy output (apm install)
+# Compiled agents and instruction deploy output (apm install / compile)
 .claude/agents/
 .cursor/agents/
 .opencode/agents/
+.claude/rules/
+.cursor/rules/kerpo-agent-hard-limits.mdc
+.cursor/rules/kerpo-board-done-and-cleanup.mdc
+AGENTS.md
