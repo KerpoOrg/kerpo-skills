@@ -96,7 +96,8 @@ OpenCode read `.agents/skills/` (converged path); Claude reads
 dependencies.
 
 Commit: `apm.yml`, `apm.lock.yaml`, `.apm/`  
-Gitignore: `apm_modules/`, `*-workspace/`, `build/`
+Gitignore: `apm_modules/`, `*-workspace/`, `build/`, deployed skills/agents/rules,
+and compiled `AGENTS.md`
 
 ## Skills interacting with each other
 

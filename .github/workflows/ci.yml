@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   validate:
-    name: Audit, lint, test
+    name: Audit, lint, test, install
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -25,3 +25,15 @@ jobs:
       - run: mise run skills -- lint
       - run: mise run ci -- lint
       - run: mise run ci -- test
+      - name: Pack and install (project scope)
+        run: mise run skills -- install
+      - name: Assert skills, agents, and instructions deployed
+        run: |
+          set -euo pipefail
+          test -f .claude/skills/kerpo-tdd/SKILL.md
+          test -f .agents/skills/kerpo-tdd/SKILL.md
+          test -f .claude/agents/kerpo-skill-author.md
+          test -f .cursor/agents/kerpo-unit-reviewer.md
+          test -f .opencode/agents/kerpo-skill-author.md
+          test -f .claude/rules/kerpo-agent-hard-limits.md
+          test -f .cursor/rules/kerpo-agent-hard-limits.mdc

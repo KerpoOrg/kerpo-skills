@@ -1,6 +1,10 @@
-lockfile_version: '1'
-generated_at: '2026-11-30T11:19:31.831774+00:00'
-apm_version: 0.36.1
+lockfile_version: '4'
+generated_at: '2026-12-26T10:35:32.471457+00:00'
+apm_version: 1.0.1
+manifest_targets:
+- claude
+- cursor
+- opencode
 dependencies: []
 deployments:
 - kind: project-relative
@@ -12,7 +16,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
+  content_hash: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
 - kind: project-relative
   target: claude
   value: .claude/agents/kerpo-unit-reviewer.md
@@ -22,7 +26,27 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
+  content_hash: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
+- kind: project-relative
+  target: claude
+  value: .claude/rules/kerpo-agent-hard-limits.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9beb235c3304eb46e531445fb657a0f175ca226c760885c53866cba0efd51532
+- kind: project-relative
+  target: claude
+  value: .claude/rules/kerpo-board-done-and-cleanup.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:500782d7d546ecf99c280e6545858e131df613fbd57a7563b0c8a36ba41ffd74
 - kind: project-relative
   target: claude
   value: .claude/skills/kerpo-aggregate-benchmark/SKILL.md
@@ -1211,7 +1235,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
+  content_hash: sha256:48edbf8cd8833f2d4bf9ba729c7d0101a7a1f4a86a9c1bf9e7fe39fd22adb1bd
 - kind: project-relative
   target: claude
   value: .claude/skills/kerpo-git-worktree-clean/evals/eval_queries.json
@@ -2100,7 +2124,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
+  content_hash: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
 - kind: project-relative
   target: cursor
   value: .cursor/agents/kerpo-unit-reviewer.md
@@ -2110,7 +2134,27 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
+  content_hash: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
+- kind: project-relative
+  target: cursor
+  value: .cursor/rules/kerpo-agent-hard-limits.mdc
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:9dd6e513b16b8451afc617d40555cb392a1d55159ea4d9296a06adc90f4adb5e
+- kind: project-relative
+  target: cursor
+  value: .cursor/rules/kerpo-board-done-and-cleanup.mdc
+  runtime: null
+  scope: project
+  owners:
+  - .
+  - local-bundle
+  active_owner: local-bundle
+  content_hash: sha256:3eb2b85a0d631a30aa8565f8d779caff7dcfa73f0e874b2d3081ccbcd8b62206
 - kind: project-relative
   target: legacy
   value: .agents/skills/kerpo-aggregate-benchmark/SKILL.md
@@ -3299,7 +3343,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
+  content_hash: sha256:48edbf8cd8833f2d4bf9ba729c7d0101a7a1f4a86a9c1bf9e7fe39fd22adb1bd
 - kind: project-relative
   target: legacy
   value: .agents/skills/kerpo-git-worktree-clean/evals/eval_queries.json
@@ -4188,7 +4232,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
+  content_hash: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
 - kind: project-relative
   target: opencode
   value: .opencode/agents/kerpo-unit-reviewer.md
@@ -4198,7 +4242,7 @@ deployments:
   - .
   - local-bundle
   active_owner: local-bundle
-  content_hash: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
+  content_hash: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
 local_deployed_files:
 - .agents/skills/kerpo-aggregate-benchmark/SKILL.md
 - .agents/skills/kerpo-aggregate-benchmark/evals/eval_queries.json
@@ -4409,6 +4453,8 @@ local_deployed_files:
 - .agents/skills/kerpo-unit-review/references/mocking.md
 - .claude/agents/kerpo-skill-author.md
 - .claude/agents/kerpo-unit-reviewer.md
+- .claude/rules/kerpo-agent-hard-limits.md
+- .claude/rules/kerpo-board-done-and-cleanup.md
 - .claude/skills/kerpo-aggregate-benchmark/SKILL.md
 - .claude/skills/kerpo-aggregate-benchmark/evals/eval_queries.json
 - .claude/skills/kerpo-aggregate-benchmark/evals/evals.json
@@ -4618,6 +4664,8 @@ local_deployed_files:
 - .claude/skills/kerpo-unit-review/references/mocking.md
 - .cursor/agents/kerpo-skill-author.md
 - .cursor/agents/kerpo-unit-reviewer.md
+- .cursor/rules/kerpo-agent-hard-limits.mdc
+- .cursor/rules/kerpo-board-done-and-cleanup.mdc
 - .opencode/agents/kerpo-skill-author.md
 - .opencode/agents/kerpo-unit-reviewer.md
 local_deployed_file_hashes:
@@ -4738,7 +4786,7 @@ local_deployed_file_hashes:
   .agents/skills/kerpo-git-worktree-add/evals/eval_queries.json: sha256:c06659625a1519d52966a78729ca7b7ee5ed86ac7cefc5f61cf6a51d390d44fe
   .agents/skills/kerpo-git-worktree-add/evals/evals.json: sha256:fdd56277ed2fd2cc9f6c254f627a9d8e30bd1ae894bb693c62a850d76f802f94
   .agents/skills/kerpo-git-worktree-add/references/conventions.md: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
-  .agents/skills/kerpo-git-worktree-clean/SKILL.md: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
+  .agents/skills/kerpo-git-worktree-clean/SKILL.md: sha256:48edbf8cd8833f2d4bf9ba729c7d0101a7a1f4a86a9c1bf9e7fe39fd22adb1bd
   .agents/skills/kerpo-git-worktree-clean/evals/eval_queries.json: sha256:e83d0c1306e9b5f8cb7f3c8e00f8c118246375424dfe9f1b12ccc62297ece8a5
   .agents/skills/kerpo-git-worktree-clean/evals/evals.json: sha256:b39bcf76af2f3e46bce95821b7b467eeaed4750d350529a0b7273189868c3e33
   .agents/skills/kerpo-git-worktree-clean/references/conventions.md: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
@@ -4826,8 +4874,10 @@ local_deployed_file_hashes:
   .agents/skills/kerpo-unit-review/evals/evals.json: sha256:ae505837361feba055abe53e00a14c0e33f1929f2caf1ca5ed0ad624370f82d9
   .agents/skills/kerpo-unit-review/references/good-tests.md: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
   .agents/skills/kerpo-unit-review/references/mocking.md: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
-  .claude/agents/kerpo-skill-author.md: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
-  .claude/agents/kerpo-unit-reviewer.md: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
+  .claude/agents/kerpo-skill-author.md: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
+  .claude/agents/kerpo-unit-reviewer.md: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
+  .claude/rules/kerpo-agent-hard-limits.md: sha256:9beb235c3304eb46e531445fb657a0f175ca226c760885c53866cba0efd51532
+  .claude/rules/kerpo-board-done-and-cleanup.md: sha256:500782d7d546ecf99c280e6545858e131df613fbd57a7563b0c8a36ba41ffd74
   .claude/skills/kerpo-aggregate-benchmark/SKILL.md: sha256:0f764e20608cbad0d222f1a7989703daf9388d0dcc863a46984f5eb4705e22a5
   .claude/skills/kerpo-aggregate-benchmark/evals/eval_queries.json: sha256:66e8c7847e5b21f5b7671115ccd6982ce66c25af80eabfe10a5ae3b7f6420104
   .claude/skills/kerpo-aggregate-benchmark/evals/evals.json: sha256:c5d382c41a840445dc71742fa71ef6af4e60d7404f8f24b282e8e9c615e54e17
@@ -4945,7 +4995,7 @@ local_deployed_file_hashes:
   .claude/skills/kerpo-git-worktree-add/evals/eval_queries.json: sha256:c06659625a1519d52966a78729ca7b7ee5ed86ac7cefc5f61cf6a51d390d44fe
   .claude/skills/kerpo-git-worktree-add/evals/evals.json: sha256:fdd56277ed2fd2cc9f6c254f627a9d8e30bd1ae894bb693c62a850d76f802f94
   .claude/skills/kerpo-git-worktree-add/references/conventions.md: sha256:d77294e4644245978f24d245d0ef607e367e12a388de43566a5d0e0e8ef87a31
-  .claude/skills/kerpo-git-worktree-clean/SKILL.md: sha256:4b103260fdda9d5812ddda2547c75c247037c3666284bf1d9ef1225b51f9c92f
+  .claude/skills/kerpo-git-worktree-clean/SKILL.md: sha256:48edbf8cd8833f2d4bf9ba729c7d0101a7a1f4a86a9c1bf9e7fe39fd22adb1bd
   .claude/skills/kerpo-git-worktree-clean/evals/eval_queries.json: sha256:e83d0c1306e9b5f8cb7f3c8e00f8c118246375424dfe9f1b12ccc62297ece8a5
   .claude/skills/kerpo-git-worktree-clean/evals/evals.json: sha256:b39bcf76af2f3e46bce95821b7b467eeaed4750d350529a0b7273189868c3e33
   .claude/skills/kerpo-git-worktree-clean/references/conventions.md: sha256:e0a467a43b12a51091cf36a7455e329881deffbbc499c3c18189ed4294879f76
@@ -5033,7 +5083,15 @@ local_deployed_file_hashes:
   .claude/skills/kerpo-unit-review/evals/evals.json: sha256:ae505837361feba055abe53e00a14c0e33f1929f2caf1ca5ed0ad624370f82d9
   .claude/skills/kerpo-unit-review/references/good-tests.md: sha256:21ce6b8519ef5c840104b71fc44aa39a9535a031d2515a76f1691cf3630ae24c
   .claude/skills/kerpo-unit-review/references/mocking.md: sha256:d4d875fd1b602c75349b2d3ab03846bbcbf22cd8f32023608ff4920cfa3307e3
-  .cursor/agents/kerpo-skill-author.md: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
-  .cursor/agents/kerpo-unit-reviewer.md: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
-  .opencode/agents/kerpo-skill-author.md: sha256:90f019779f7f7f8f1039e054460480af459ee839ed3c8dc95ab2eaa8b3dd9bdd
-  .opencode/agents/kerpo-unit-reviewer.md: sha256:eabef0472c13f87a34d2d333fb9b5c421f479a30f18643b7e386511db2e04b61
+  .cursor/agents/kerpo-skill-author.md: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
+  .cursor/agents/kerpo-unit-reviewer.md: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
+  .cursor/rules/kerpo-agent-hard-limits.mdc: sha256:9dd6e513b16b8451afc617d40555cb392a1d55159ea4d9296a06adc90f4adb5e
+  .cursor/rules/kerpo-board-done-and-cleanup.mdc: sha256:3eb2b85a0d631a30aa8565f8d779caff7dcfa73f0e874b2d3081ccbcd8b62206
+  .opencode/agents/kerpo-skill-author.md: sha256:4c2863d208fc6771de9112d5bf0802c3f8be81a9c02beebb07bca672dc2955cc
+  .opencode/agents/kerpo-unit-reviewer.md: sha256:7ae1d4a0075b47e108e276dadc31eaf0621ca1996ffc4830bf217b372bab5cfc
+local_staged_files:
+- apm_modules/kerpo-skills/.apm/instructions/kerpo-agent-hard-limits.instructions.md
+- apm_modules/kerpo-skills/.apm/instructions/kerpo-board-done-and-cleanup.instructions.md
+local_staged_file_hashes:
+  apm_modules/kerpo-skills/.apm/instructions/kerpo-agent-hard-limits.instructions.md: sha256:b4cdf524528501e51b5376b8ff9a12c17ee4092add90eb5667eab2c2b43ad5c1
+  apm_modules/kerpo-skills/.apm/instructions/kerpo-board-done-and-cleanup.instructions.md: sha256:f79d23ebc1dd0b82b53993aad06c80041fb81ba54ed9309e607a879b14488c5a
