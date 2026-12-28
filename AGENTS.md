@@ -2,7 +2,7 @@
 
 Read [.claude/CLAUDE.md](.claude/CLAUDE.md) for how to work in this repository.
 The always-on rules this package ships are in
-[.apm/instructions/](.apm/instructions/); they apply here too.
+[packages/core/.apm/instructions/](packages/core/.apm/instructions/); they apply here too.
 
 <!-- kerpo-skill-policy:start -->
 ## Repository skill policy

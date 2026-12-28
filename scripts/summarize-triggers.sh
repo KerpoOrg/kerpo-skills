@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Emit a Markdown summary of the latest trigger-eval results.
-# Reads .apm/skills/*/evals/trigger-results.json (written by test-triggers.sh).
+# Reads packages/*/.apm/skills/*/evals/trigger-results.json (written by test-triggers.sh).
 # Safe to run when no results exist. Always exits 0 — it is report-only.
 set -euo pipefail
 
 shopt -s nullglob
-files=(.apm/skills/*/evals/trigger-results.json)
+files=(packages/*/.apm/skills/*/evals/trigger-results.json)
 shopt -u nullglob
 
 echo "## Skill trigger evals"

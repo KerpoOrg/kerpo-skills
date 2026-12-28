@@ -4,7 +4,15 @@ description: Jouni's daily skills for Claude Code, Cursor, and OpenCode
 author: kerpo
 license: MIT
 dependencies:
-  apm: []
+  apm:
+    - ./packages/core
+    - ./packages/ghi
+    - ./packages/gh
+    - ./packages/gha
+    - ./packages/t3c
+    - ./packages/mise
+    - ./packages/tdd
+    - ./packages/authoring
   mcp: []
 includes: auto
 targets:

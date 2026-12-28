@@ -1,0 +1,15 @@
+name: kerpo-skills-authoring
+version: 1.14.0
+description: Skill authoring and eval skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

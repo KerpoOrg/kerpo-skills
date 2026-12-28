@@ -2,7 +2,7 @@
 
 setup() {
   PROJECT_ROOT="$(cd "$BATS_TEST_DIRNAME/../.." && pwd)"
-  INIT="$PROJECT_ROOT/.apm/skills/kerpo-skill-policy-init/scripts/init.sh"
+  INIT="$PROJECT_ROOT/packages/core/.apm/skills/kerpo-skill-policy-init/scripts/init.sh"
   REPO="$BATS_TEST_TMPDIR/repo"
   git init -q "$REPO"
   cd "$REPO"
@@ -107,9 +107,9 @@ setup() {
 @test "every skill and the scaffold carry the same repository policy section" {
   cd "$PROJECT_ROOT"
   section() { sed 's/\\`/`/g' "$1" | awk 'on && /^## /{exit} /^## Repository policy$/{on=1} on'; }
-  expected="$(section .apm/skills/kerpo-example/SKILL.md)"
+  expected="$(section packages/authoring/.apm/skills/kerpo-example/SKILL.md)"
   [[ "$expected" == *'overrides anything this skill defines'* ]]
-  for f in .apm/skills/*/SKILL.md scripts/new-skill.sh; do
+  for f in packages/*/.apm/skills/*/SKILL.md scripts/new-skill.sh; do
     [ "$(section "$f")" = "$expected" ] || { echo "differs: $f"; false; }
   done
 }

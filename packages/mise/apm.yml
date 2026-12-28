@@ -1,0 +1,15 @@
+name: kerpo-skills-mise
+version: 1.14.0
+description: mise task skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

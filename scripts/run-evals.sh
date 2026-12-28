@@ -4,6 +4,8 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck disable=SC1091
 . "$SCRIPT_DIR/lib/opencode-eval.sh"
+# shellcheck disable=SC1091
+. "$SCRIPT_DIR/lib/skill-dir.sh"
 
 SKILL_NAME="${1:-}"
 ITERATION="${2:-1}"
@@ -13,7 +15,7 @@ if [[ -z "$SKILL_NAME" ]]; then
   exit 1
 fi
 
-SKILL_DIR=".apm/skills/$SKILL_NAME"
+SKILL_DIR="$(skill_dir "$SKILL_NAME")"
 EVALS_FILE="$SKILL_DIR/evals/evals.json"
 WORKSPACE="${SKILL_NAME}-workspace/iteration-${ITERATION}"
 

@@ -12,8 +12,13 @@ Only Jouni moves a card to Done by default (see the always-on
 
 ## Repo structure
 
+Skills are split into packs. The root `apm.yml` holds no skills; it depends on
+every pack. Optional packs depend on `core`. The README lists the packs and how
+to add one. A skill may name a skill from another optional pack, but must not
+need it.
+
 ```
-.apm/skills/kerpo-<name>/
+packages/<pack>/.apm/skills/kerpo-<name>/
 ├── SKILL.md                    # required
 ├── references/                 # long content (loaded by reference)
 ├── scripts/                    # executable code
@@ -26,7 +31,7 @@ Only Jouni moves a card to Done by default (see the always-on
 ## Creating a new skill
 
 ```bash
-./scripts/new-skill.sh kerpo-<name>
+./scripts/new-skill.sh kerpo-<name> <pack>
 ```
 
 This creates the correct directory structure and a SKILL.md skeleton.
@@ -66,7 +71,7 @@ word; `tests/mise-tasks/skill-policy.bats` checks it.
 ### 1. Structural validity
 ```bash
 mise run skills -- audit          # all skills, fast (no evals)
-apm pack --dry-run
+mise run ci -- test                # includes pack wiring and installs
 ```
 
 ### 2. Trigger testing (description)
@@ -96,8 +101,7 @@ Evals use free OpenCode Zen models (`mise` pins `opencode`; run
 ## Deploy
 
 ```bash
-apm pack                              # creates build/kerpo-skills-x.y.z/
-apm install build/kerpo-skills-x.y.z # deploys to this project (project scope)
+mise run skills -- install           # bundles all packs, deploys to this project
 mise run skills -- install --global  # deploys to user scope (~/.claude/skills, ~/.agents/skills; OpenCode user skills go to ~/.agents/skills)
 ```
 
@@ -108,19 +112,19 @@ OpenCode read `.agents/skills/` (converged path); Claude reads
 `~/.config/opencode/skills/`; a leftover native copy wins for the same skill
 id.
 
-`apm install` without an argument installs only external `dependencies.apm`
-dependencies.
+`apm pack` on the root fails, because it refuses in-repo path dependencies. The
+install task bundles the packs as one flat package instead. Consumers install
+from git tags.
 
-Commit: `apm.yml`, `apm.lock.yaml`, `.apm/`  
-Gitignore: `apm_modules/`, `*-workspace/`, `build/`, deployed skills/agents/rules
+Commit: `apm.yml`, `packages/`  
+Gitignore: `apm.lock.yaml`, `apm_modules/`, `*-workspace/`, `build/`, deployed skills/agents/rules
 
 `AGENTS.md` is hand-written and committed here, so `apm compile` leaves it alone.
 
 ## Skills interacting with each other
 
-- **Shared content:** `.apm/references/` → reference with `LOAD references/shared.md`
-- **Package deps:** `apm.yml` → `dependencies.apm: [kerpo/other@v1.0.0]`
-- **Agents:** `.apm/agents/*.agent.md` can orchestrate multiple skills. They
+- **Shared skills and rules:** put them in `core`; every pack depends on it
+- **Agents:** `packages/<pack>/.apm/agents/*.agent.md` can orchestrate multiple skills. They
   deploy verbatim per target (`.claude/agents/`, `.cursor/agents/`,
   `.opencode/agents/`) — no per-target transform, so avoid a `tools` field
   (Claude wants a list, OpenCode wants a mapping; no shape fits both; use
