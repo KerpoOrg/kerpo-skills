@@ -1,5 +1,5 @@
 name: kerpo-skills-core
-version: 1.14.0
+version: 2.0.0
 description: Always-on rules, repository policy, and git and worktree skills
 author: kerpo
 license: MIT
