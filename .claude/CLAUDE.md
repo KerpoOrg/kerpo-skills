@@ -2,6 +2,14 @@
 
 Public APM skill package for Claude Code, Cursor, and OpenCode. All skills use the `kerpo-` prefix.
 
+## Project board
+
+kerpo-skills work is tracked on the plan.kerpo.org board:
+https://plan.kerpo.org/kerpo-productions/kerpo/KS
+
+Only Jouni moves a card to Done by default (see the always-on
+`kerpo-board-done-and-cleanup` rule).
+
 ## Repo structure
 
 ```
