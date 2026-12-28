@@ -1,0 +1,18 @@
+[
+  {"query": "Write a TDR for choosing Playwright", "should_trigger": true},
+  {"query": "Record why we chose Neon as our database", "should_trigger": true},
+  {"query": "We replaced Redis with Valkey, update the decision record", "should_trigger": true},
+  {"query": "Document the decision to use gRPC between the services", "should_trigger": true},
+  {"query": "Create a technical decision record for Microsoft APM", "should_trigger": true},
+  {"query": "Supersede the TDR about PlanetScale", "should_trigger": true},
+  {"query": "Write down why we picked SQLite over Postgres here", "should_trigger": true},
+  {"query": "tee tdr siitä miksi valitsimme Neonin", "should_trigger": true},
+  {"query": "Write an ADR that databases must scale to zero, no product names", "should_trigger": false},
+  {"query": "Which TDRs affect this issue?", "should_trigger": false},
+  {"query": "The PR is ready, any decisions in it?", "should_trigger": false},
+  {"query": "Should we use Redis or Valkey?", "should_trigger": false},
+  {"query": "Upgrade Playwright to the latest version", "should_trigger": false},
+  {"query": "Explain how gRPC works", "should_trigger": false},
+  {"query": "Write unit tests for the cache", "should_trigger": false},
+  {"query": "Document the API endpoints", "should_trigger": false}
+]

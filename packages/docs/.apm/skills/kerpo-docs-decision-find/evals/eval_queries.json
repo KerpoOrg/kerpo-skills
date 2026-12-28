@@ -1,0 +1,18 @@
+[
+  {"query": "Refine issue 42 and check which decisions affect it", "should_trigger": true},
+  {"query": "Which ADRs do we need to respect for this feature?", "should_trigger": true},
+  {"query": "Have we already decided how to store files?", "should_trigger": true},
+  {"query": "Does this work item collide with any ADR?", "should_trigger": true},
+  {"query": "Before we start planning the export feature, what have we decided earlier that matters?", "should_trigger": true},
+  {"query": "List the TDRs relevant to the login work", "should_trigger": true},
+  {"query": "Did we already try websockets and drop them?", "should_trigger": true},
+  {"query": "mitkä adr:t vaikuttavat tähän työhön", "should_trigger": true},
+  {"query": "The PR is ready, did we decide anything new?", "should_trigger": false},
+  {"query": "Write an ADR about using events between services", "should_trigger": false},
+  {"query": "We replaced Redis with Valkey, update the decision record", "should_trigger": false},
+  {"query": "Assign issue 42 to me", "should_trigger": false},
+  {"query": "Summarize the changes in this branch", "should_trigger": false},
+  {"query": "Find untested functions in this module", "should_trigger": false},
+  {"query": "Generate an architecture diagram of the repo", "should_trigger": false},
+  {"query": "Close issue 42, it is done", "should_trigger": false}
+]

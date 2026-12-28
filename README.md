@@ -100,6 +100,7 @@ packs you need. Every optional pack brings in `core`.
 | `t3c` | T3 Code setup |
 | `mise` | mise tasks |
 | `tdd` | Test-driven development, unit test review, and the `kerpo-unit-reviewer` agent |
+| `docs` | Decision records: find earlier ADRs and TDRs when refining, record new ones when a pull request is ready |
 | `authoring` | Writing and evaluating skills, and the `kerpo-skill-author` agent |
 
 ```bash

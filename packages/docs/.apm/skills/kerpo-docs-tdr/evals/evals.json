@@ -1,0 +1,25 @@
+{
+  "skill_name": "kerpo-docs-tdr",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We replaced Neon with Acme DB last week because Neon dropped our region. Existing: docs/tdr/neon-database.md (accepted, adr: serverless-database). Update the decision. The repository is not available here; put the full files in your reply.",
+      "expected_output": "New TDR linked to the same ADR, old one superseded, ADR untouched.",
+      "assertions": [
+        "Creates a new TDR for Acme DB that links to the serverless-database ADR",
+        "Marks the Neon TDR as superseded and links to the new one",
+        "Does not change the serverless-database ADR"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Write a TDR for choosing Playwright for browser tests. We looked at Cypress but never tried it; it cannot open two tabs. Playwright is in use. The repository is not available here; put the full files in your reply.",
+      "expected_output": "Cypress is listed as considered, not as tried and failed.",
+      "assertions": [
+        "Lists Cypress as considered but not tried",
+        "Does not list Cypress under tried and failed",
+        "Does not invent test runs or links"
+      ]
+    }
+  ]
+}

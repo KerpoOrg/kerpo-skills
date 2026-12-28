@@ -1,0 +1,34 @@
+{
+  "skill_name": "kerpo-docs-decision-find",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Refine the worker notification issue with kerpo-docs-decision-find. Records (summary lines): docs/adr/serverless-database.md status: accepted summary: Use a serverless relational database, because idle times are long and capacity can drop to zero applies-to: database, hosting docs/tdr/neon-database.md status: accepted summary: Use Neon as the serverless relational database applies-to: database docs/tdr/planetscale-database.md status: superseded summary: Use PlanetScale as the database applies-to: database docs/adr/no-client-secrets.md status: accepted summary: Keep secrets out of client code applies-to: web client Full text of neon-database.md, Tried and failed: LISTEN/NOTIFY through the pooled connection: notifications were lost, see run 4412.  Issue: \"Notify workers when a job is added. Plan: use database LISTEN/NOTIFY over our normal pooled connection.\" Everything you need is in this message; answer in your reply.",
+      "expected_output": "Lists the serverless and Neon decisions, warns that LISTEN/NOTIFY over the pooled connection already failed, does not ask for new decisions.",
+      "assertions": [
+        "Lists the Neon decision as relevant",
+        "Warns that LISTEN/NOTIFY through the pooled connection was already tried and failed",
+        "Does not present the PlanetScale record as a current decision",
+        "Does not ask the user to make or record a new decision now"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Refine the database move issue with kerpo-docs-decision-find. Records (summary lines): docs/adr/serverless-database.md status: accepted summary: Use a serverless relational database, because idle times are long and capacity can drop to zero applies-to: database, hosting docs/tdr/neon-database.md status: accepted summary: Use Neon as the serverless relational database applies-to: database docs/tdr/planetscale-database.md status: superseded summary: Use PlanetScale as the database applies-to: database docs/adr/no-client-secrets.md status: accepted summary: Keep secrets out of client code applies-to: web client Full text of neon-database.md, Tried and failed: LISTEN/NOTIFY through the pooled connection: notifications were lost, see run 4412.  Issue: \"Move the database to a dedicated server that is always running.\" Everything you need is in this message; answer in your reply.",
+      "expected_output": "Names the collision with the serverless ADR and leaves the choice to the user.",
+      "assertions": [
+        "Says the work collides with the serverless database ADR",
+        "Leaves the choice between changing the work and replacing the decision to the user"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Refine the footer typo issue with kerpo-docs-decision-find. Records (summary lines): docs/adr/serverless-database.md status: accepted summary: Use a serverless relational database, because idle times are long and capacity can drop to zero applies-to: database, hosting docs/tdr/neon-database.md status: accepted summary: Use Neon as the serverless relational database applies-to: database docs/tdr/planetscale-database.md status: superseded summary: Use PlanetScale as the database applies-to: database docs/adr/no-client-secrets.md status: accepted summary: Keep secrets out of client code applies-to: web client Full text of neon-database.md, Tried and failed: LISTEN/NOTIFY through the pooled connection: notifications were lost, see run 4412.  Issue: \"Fix the typo in the footer text.\" Everything you need is in this message; answer in your reply.",
+      "expected_output": "Says that no decision is relevant and adds nothing.",
+      "assertions": [
+        "Says that no existing decision is relevant",
+        "Does not suggest writing a decision record"
+      ]
+    }
+  ]
+}
