@@ -12,8 +12,10 @@ Code, Cursor, and OpenCode. Consumers install from git tags. The APM version is
 pinned in `mise.toml`.
 
 ## Why
-Unknown. APM has been used since the first commit on 2026-08-18, and the reason
-for choosing it over other options was not written down.
+It was the first tool found that does package management for AI agent skills, and
+it has been used since the first commit on 2026-08-18. No alternatives were
+looked for or compared, so this record is no evidence that APM is the best
+option. Compare the alternatives if APM becomes a problem.
 
 ## Guarded by
 - `tests/mise-tasks/packs.bats`
