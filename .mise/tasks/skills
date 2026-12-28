@@ -53,7 +53,7 @@ cmd_lint() {
   while IFS= read -r f; do
     [[ -n "$f" ]] || continue
     files+=("$f")
-  done < <(find scripts .mise/tasks -type f \( -name '*.sh' -o -path './.mise/tasks/*' ! -name '*.*' \) ! -name '.*' | sort)
+  done < <({ find scripts .mise/tasks -type f \( -name '*.sh' -o -path './.mise/tasks/*' ! -name '*.*' \) ! -name '.*'; find .apm/skills -type f -path '*/scripts/*.sh'; } | sort)
 
   if [[ ${#files[@]} -eq 0 ]]; then
     echo "Info: no shell scripts to lint" >&2

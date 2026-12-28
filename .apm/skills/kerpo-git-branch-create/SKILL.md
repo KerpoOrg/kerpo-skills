@@ -17,6 +17,15 @@ metadata:
 
 Creates a new git branch on an existing checkout. Does **not** add a worktree.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 ### Step 1 — Resolve context and conventions

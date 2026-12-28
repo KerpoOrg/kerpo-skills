@@ -44,6 +44,10 @@ metadata:
 - Explicitly mention near-miss cases that should NOT trigger
 - Test trigger accuracy before deploying
 
+**Repository policy section:** every SKILL.md carries the same
+`## Repository policy` section, which `new-skill.sh` adds. Keep it word for
+word; `tests/mise-tasks/skill-policy.bats` checks it.
+
 **Progressive disclosure — keep SKILL.md lean:**
 - Agents load `name` + `description` always (~100 tokens)
 - `SKILL.md` body is loaded only when activated (<5000 tokens)
@@ -100,8 +104,9 @@ id.
 dependencies.
 
 Commit: `apm.yml`, `apm.lock.yaml`, `.apm/`  
-Gitignore: `apm_modules/`, `*-workspace/`, `build/`, deployed skills/agents/rules,
-and compiled `AGENTS.md`
+Gitignore: `apm_modules/`, `*-workspace/`, `build/`, deployed skills/agents/rules
+
+`AGENTS.md` is hand-written and committed here, so `apm compile` leaves it alone.
 
 ## Skills interacting with each other
 
@@ -115,6 +120,11 @@ and compiled `AGENTS.md`
   and skip the skill evals machinery.
 
 <!-- kerpo-gh-content-policy-learn:start -->
+## Repository skill policy
+
+This repo's own policy files are linked from `.kerpo-skill-policy/index.md`,
+and `AGENTS.md` points there. Add a link when you add a policy file.
+
 ## GitHub content policy
 
 Full policy: `.github/content-policy.md` (learned 2026-08-19, re-confirmed

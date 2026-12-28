@@ -1,0 +1,14 @@
+[
+  {"query": "initialize kerpo skill policy in this repo", "should_trigger": true},
+  {"query": "set up .kerpo-skill-policy for this project", "should_trigger": true},
+  {"query": "I just installed kerpo-skills here, let this repo override the defaults", "should_trigger": true},
+  {"query": "link our existing policy files so the kerpo skills follow them", "should_trigger": true},
+  {"query": "make AGENTS.md point at our skill policy folder", "should_trigger": true},
+  {"query": "our repo has its own rules for closing cards, how do I make kerpo skills respect them", "should_trigger": true},
+  {"query": "learn PR conventions from this repo's history", "should_trigger": false},
+  {"query": "generate a content policy from GitLab history", "should_trigger": false},
+  {"query": "do any of my installed skills conflict with kerpo-tdd", "should_trigger": false},
+  {"query": "set up this repo for t3code", "should_trigger": false},
+  {"query": "write an AGENTS.md that explains how to build this project", "should_trigger": false},
+  {"query": "review our privacy policy page copy", "should_trigger": false}
+]

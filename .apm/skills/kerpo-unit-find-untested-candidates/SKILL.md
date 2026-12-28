@@ -21,6 +21,15 @@ Ranks 1–3 untested public units worth locking, then stops. Does not write
 tests and does not run a TDD cycle. Behavior that should change belongs to
 `kerpo-tdd`; tests that already exist belong to `kerpo-unit-review`.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 ### Step 1 — Detect the repo's test convention

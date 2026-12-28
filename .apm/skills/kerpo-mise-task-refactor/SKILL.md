@@ -21,6 +21,15 @@ metadata:
 Applies kerpo mise-task conventions to an existing project: migrate, rename,
 collapse, add help/lint/test, and remove footguns.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## When to use
 
 - “refactor our mise tasks to standards”

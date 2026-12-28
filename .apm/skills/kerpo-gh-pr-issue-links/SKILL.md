@@ -15,6 +15,15 @@ metadata:
 Maintains PR↔issue link consistency and updates issue descriptions to show
 which PRs they are connected to and what the PR is expected to close.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## When to use
 - “link PR #N to its issue(s)”
 - “update PR issue links for PR #N”

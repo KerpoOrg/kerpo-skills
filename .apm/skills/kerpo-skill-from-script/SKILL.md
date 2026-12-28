@@ -17,6 +17,15 @@ metadata:
 Converts a script into one or more APM skills in the kerpo-skills repo, replacing
 imperative code with agent-native instructions.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Step 1 — Analyze the script
 
 Read the script and summarize:
@@ -74,6 +83,15 @@ metadata:
 # kerpo-<name>
 
 One-sentence description.
+
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
 
 ## Instructions
 

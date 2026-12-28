@@ -37,3 +37,6 @@ jobs:
           test -f .opencode/agents/kerpo-skill-author.md
           test -f .claude/rules/kerpo-agent-hard-limits.md
           test -f .cursor/rules/kerpo-agent-hard-limits.mdc
+          test -f .claude/rules/kerpo-skill-policy.md
+          test -f .cursor/rules/kerpo-skill-policy.mdc
+          test -f .agents/skills/kerpo-skill-policy-init/scripts/init.sh

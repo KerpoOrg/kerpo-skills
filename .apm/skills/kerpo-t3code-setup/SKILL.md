@@ -35,6 +35,15 @@ a guard so every future T3 worktree session self-corrects. It is a scaffold
 for later setup tasks (T3-, Cursor-, or Claude-specific); keep each task
 small, idempotent, and additive.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 ### Step 0 — Idempotency promise

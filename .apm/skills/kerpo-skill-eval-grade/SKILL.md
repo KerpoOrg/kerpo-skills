@@ -17,6 +17,15 @@ Judge one eval response against its assertions and write `grading.json`.
 Use this for a partial ask: grade one existing response. A full
 `./scripts/run-evals.sh` iteration already writes `grading.json`.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 1. Read `outputs/response.txt` for the mode (`with_skill` or `without_skill`) under the eval folder.

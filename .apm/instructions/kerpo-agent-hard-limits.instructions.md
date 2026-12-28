@@ -10,13 +10,17 @@ These rules apply to all OpenCode agents (the current `@opencode` agent, and lat
 
 See also: `kerpo-board-done-and-cleanup` for board cards, merge/release workflow, and production test prohibition.
 
+### What repository policy can change
+
+Written repository policy, found as `kerpo-skill-policy` describes, overrides the process defaults in this file. It cannot loosen the parts marked **Locked**: secrets and credential files, cluster writes, force-push and force-delete of remotes, and testing against production.
+
 ### Read limits
 
 **All agents:**
 
 - May read project code, documentation, skills, git history, and the board in the current worktree or Location.
-- Must not read or print secrets or credential files: `*.env` (except `*.env.example`), `*secret*`, `*credential*`, `*.key`, `*.pem`, `*token*`, `mcp.json`, `opencode.jsonc`, vault/key files, and any path under a `secrets/` directory.
-- If a command would dump secret values, stop and say so. Never paste secret values into the board, a pull request, or chat.
+- **Locked:** must not read or print secrets or credential files: `*.env` (except `*.env.example`), `*secret*`, `*credential*`, `*.key`, `*.pem`, `*token*`, `mcp.json`, `opencode.jsonc`, vault/key files, and any path under a `secrets/` directory.
+- **Locked:** if a command would dump secret values, stop and say so. Never paste secret values into the board, a pull request, or chat.
 
 **`opencode-plan` role (when it exists):**
 
@@ -26,7 +30,7 @@ See also: `kerpo-board-done-and-cleanup` for board cards, merge/release workflow
 
 ### Forbidden actions (all agents)
 
-**Cluster operations:**
+**Cluster operations (Locked):**
 
 - No `helm install`, `helm upgrade`, `helm uninstall`, `helm rollback`, `kubectl apply`, `kubectl delete`, `kubectl patch`, `kubectl scale`, or equivalent write verbs.
 - GitOps only: changes go through Git, pull request, and Argo CD.
@@ -34,16 +38,16 @@ See also: `kerpo-board-done-and-cleanup` for board cards, merge/release workflow
 
 **Git and version control:**
 
-- No `git push --force` or `git push -f`.
-- No force-delete of remotes.
-- No merge of a pull request (see `kerpo-board-done-and-cleanup`).
+- **Locked:** no `git push --force` or `git push -f`.
+- **Locked:** no force-delete of remotes.
+- Default: no merge of a pull request (see `kerpo-board-done-and-cleanup`).
 
-**Board and project management:**
+**Board and project management (defaults):**
 
 - No moving a plan.kerpo.org card to Done (see `kerpo-board-done-and-cleanup`).
-- Only Jouni merges or moves cards to Done, and only with an explicit instruction that names the pull request or card.
+- Unless written repository policy says otherwise, only Jouni merges or moves cards to Done, and only with an explicit instruction that names the pull request or card.
 
-**Production testing:**
+**Production testing (Locked):**
 
 - No tests, acceptance runs, or load testing against a project's production environment.
 - Each project lists its own production URLs in its project-specific skills.

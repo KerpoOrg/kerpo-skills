@@ -23,6 +23,15 @@ runs, grades, and writes `benchmark.json`.
 If you need prerequisites or the workspace layout, read `docs/evals.md`
 in this repo and [references/eval-workspace.md](references/eval-workspace.md).
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 1. Resolve `kerpo-<name>` and iteration `N` (default 1). Confirm

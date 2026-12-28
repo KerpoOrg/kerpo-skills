@@ -92,6 +92,64 @@ update.
 apm install KerpoOrg/kerpo-skills --skill kerpo-tdd --skill kerpo-git-context
 ```
 
+## Let a repository override the skills
+
+The skills and always-on rules are defaults. A repository's written policy
+overrides them. Set it up once per repository by asking your agent to
+"initialize kerpo skill policy", or run the script behind that skill:
+
+```bash
+# project install; for a global install use ~/.agents/skills/...
+bash .agents/skills/kerpo-skill-policy-init/scripts/init.sh
+```
+
+The script:
+
+- creates `.kerpo-skill-policy/index.md`, the list of this repository's policy
+  files. Existing files such as `.github/content-policy.md` stay where they are
+  and are linked from it.
+- adds a section between `<!-- kerpo-skill-policy:start -->` and
+  `<!-- kerpo-skill-policy:end -->` in `AGENTS.md`, or creates the file. Text
+  outside the markers is not changed.
+
+It is safe to re-run. Commit both files. Agents read `AGENTS.md`, then the
+index, then the files they link to.
+
+**Policy and convention.** Policy is written down, and it overrides. Convention
+is an unwritten way of working, and it does not override anything. To turn
+convention into policy, write it down and link it, or use
+`kerpo-gh-content-policy-learn` or `kerpo-gl-content-policy-learn`.
+
+For example, only Jouni moves a plan.kerpo.org card to Done by default. A
+linked policy file can change that:
+
+```markdown
+An agent may move a Chore card to Done after its pull request has merged and
+CI on main has passed.
+```
+
+**Locked safety limits.** No repository policy can loosen these:
+
+- reading or printing secrets and credential files
+- force-push and force-delete of remotes
+- testing against production
+- cluster write commands; cluster changes go through GitOps
+
+**With `apm compile`.** APM does not write into an `AGENTS.md` it did not
+generate. If you use `apm compile -t opencode` in the repository, add
+`<!-- apm:start -->` and `<!-- apm:end -->` lines to `AGENTS.md` outside the
+policy section, and set this in `apm.yml`:
+
+```yaml
+compilation:
+  agents_md:
+    mode: managed_section
+```
+
+If APM generates the whole `AGENTS.md`, the next compile removes the pointer
+section. Agents still find the folder, because the compiled
+`kerpo-skill-policy` rule names it.
+
 ---
 
 ## Development (maintainer)
@@ -218,8 +276,7 @@ dependencies:
 
 Commit: `apm.yml`, `apm.lock.yaml`, `.apm/`  
 Ignore: `apm_modules/`, `*-workspace/`, `build/`, `.agents/skills/`, `.claude/skills/`,
-deployed instruction copies (`.claude/rules/`, generated `.cursor/rules/kerpo-*.mdc`),
-and compiled `AGENTS.md`
+deployed instruction copies (`.claude/rules/`, generated `.cursor/rules/kerpo-*.mdc`)
 
 ## License
 

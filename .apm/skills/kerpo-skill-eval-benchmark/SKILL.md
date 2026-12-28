@@ -18,6 +18,15 @@ Fold one iteration's timing and grading files into `benchmark.json` and interpre
 Use this for a partial ask: summarize an existing workspace. A full
 `./scripts/run-evals.sh` iteration already writes `benchmark.json`.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 1. Open `kerpo-<name>-workspace/iteration-<N>/` and find every `eval-*/` directory.

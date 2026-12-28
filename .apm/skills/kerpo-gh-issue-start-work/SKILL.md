@@ -20,6 +20,15 @@ metadata:
 Claims a GitHub issue before work begins, then optionally sets up a branch /
 worktree per **project conventions**. Never runs worktree cleanup.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 ### Step 1 — Resolve issue and repo
