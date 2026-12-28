@@ -1,0 +1,34 @@
+{
+  "skill_name": "kerpo-docs-decision-capture",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "The PR is ready. What it did: replaced our cron container with a managed queue, Acme Queue, because jobs were lost when the container restarted. We first tried retrying in the container, but test_job_survives_restart stayed red. There are no decision records in the repo. Any decisions here? The repository is not available here; put the full files in your reply.",
+      "expected_output": "Finds a new decision, splits guideline and product, records the failed retry with its test.",
+      "assertions": [
+        "Identifies the change to a managed queue as a new decision",
+        "Records Acme Queue in a TDR, not in an ADR",
+        "Lists retrying in the container as tried and failed, naming test_job_survives_restart",
+        "Does not invent rejected options that the prompt does not mention"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Mark this PR ready. It bumps a logging library from 4.1.2 to 4.1.3 and fixes a null check with a new test. The repository is not available here; give your answer in your reply.",
+      "expected_output": "Answers that there are no decisions and writes no record.",
+      "assertions": [
+        "Says there are no decisions to record",
+        "Does not draft an ADR or TDR"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The PR is ready. The plan in the issue said to use Redis for the cache, but we ended up with an in-process cache because one instance is enough. The change adds the in-process cache and nothing else is documented. Record what is needed. The repository is not available here; put the full files in your reply.",
+      "expected_output": "Records what was done, not the plan. Redis is not listed as tried.",
+      "assertions": [
+        "The decision recorded is the in-process cache",
+        "Does not claim that Redis was tried and failed"
+      ]
+    }
+  ]
+}

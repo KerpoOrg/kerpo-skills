@@ -1,0 +1,25 @@
+{
+  "skill_name": "kerpo-docs-adr",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an ADR: we use Neon because our app is idle most of the day and we want to pay nothing when idle. Neon is already in use. The repository is not available here; put the full files in your reply.",
+      "expected_output": "An ADR for a serverless database without the product name.",
+      "assertions": [
+        "The ADR's decision states a guideline about a serverless or scale-to-zero database",
+        "The ADR does not name Neon as the decision",
+        "The reason given is the long idle time or paying nothing when idle",
+        "The status is accepted"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Write an ADR for our rule that all services talk to each other through events. I do not remember why we did it. The repository is not available here; put the full files in your reply.",
+      "expected_output": "Writes the ADR with the reason unknown, or asks for it.",
+      "assertions": [
+        "Does not invent a reason for the decision",
+        "Writes the reason as unknown or asks the user for it"
+      ]
+    }
+  ]
+}

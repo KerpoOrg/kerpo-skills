@@ -1,0 +1,18 @@
+[
+  {"query": "This PR is ready, mark it ready for review", "should_trigger": true},
+  {"query": "Did we make any architectural decisions in this PR?", "should_trigger": true},
+  {"query": "Capture the decisions from this pull request", "should_trigger": true},
+  {"query": "Any undocumented decisions we noticed while doing this?", "should_trigger": true},
+  {"query": "The work is finished, check for new technical design decisions before I review", "should_trigger": true},
+  {"query": "Is this PR ready? Check decisions too", "should_trigger": true},
+  {"query": "What did we decide in this branch that should be written down?", "should_trigger": true},
+  {"query": "tehtiinkö tässä pr:ssä uusia arkkitehtuuripäätöksiä", "should_trigger": true},
+  {"query": "Which ADRs affect issue 42?", "should_trigger": false},
+  {"query": "Write a TDR for choosing Playwright", "should_trigger": false},
+  {"query": "Supersede the ADR about serverless databases", "should_trigger": false},
+  {"query": "Update the checklist in the PR description", "should_trigger": false},
+  {"query": "Document the whole repository from scratch", "should_trigger": false},
+  {"query": "Review this PR for bugs", "should_trigger": false},
+  {"query": "Rebase this branch on main", "should_trigger": false},
+  {"query": "Why did CI fail on this PR?", "should_trigger": false}
+]

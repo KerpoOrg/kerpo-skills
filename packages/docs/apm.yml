@@ -1,0 +1,15 @@
+name: kerpo-skills-docs
+version: 2.0.0
+description: Architectural and technical decision record skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

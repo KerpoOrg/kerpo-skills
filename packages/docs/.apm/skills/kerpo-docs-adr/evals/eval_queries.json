@@ -1,0 +1,18 @@
+[
+  {"query": "Write an ADR: all skills are distributed through a package manager", "should_trigger": true},
+  {"query": "Record the guideline that databases must scale to zero", "should_trigger": true},
+  {"query": "Supersede our ADR about event-driven services", "should_trigger": true},
+  {"query": "Create an architectural decision record for keeping one repo for all packs", "should_trigger": true},
+  {"query": "Document the architectural guideline that clients never hold secrets", "should_trigger": true},
+  {"query": "Add an ADR, we always deploy through Git", "should_trigger": true},
+  {"query": "This ADR no longer holds, replace it", "should_trigger": true},
+  {"query": "kirjoita adr siitä että kaikki palvelut ovat tilattomia", "should_trigger": true},
+  {"query": "Record why we chose Neon as our database", "should_trigger": false},
+  {"query": "Which ADRs matter for this issue?", "should_trigger": false},
+  {"query": "The PR is ready, did we decide anything?", "should_trigger": false},
+  {"query": "Write a TDR for Playwright", "should_trigger": false},
+  {"query": "Write a README for this project", "should_trigger": false},
+  {"query": "Explain what an ADR is", "should_trigger": false},
+  {"query": "Create a runbook for restoring backups", "should_trigger": false},
+  {"query": "List the npm dependencies", "should_trigger": false}
+]

@@ -18,6 +18,7 @@ mise.local.toml
 .cursor/rules/kerpo-agent-hard-limits.mdc
 .cursor/rules/kerpo-board-done-and-cleanup.mdc
 .cursor/rules/kerpo-skill-policy.mdc
+.cursor/rules/kerpo-docs-ready-question.mdc
 
 # Local install state; every dependency is a folder in this repo
 /apm.lock.yaml

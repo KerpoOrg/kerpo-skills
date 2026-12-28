@@ -13,6 +13,7 @@ dependencies:
     - ./packages/mise
     - ./packages/tdd
     - ./packages/authoring
+    - ./packages/docs
   mcp: []
 includes: auto
 targets:
