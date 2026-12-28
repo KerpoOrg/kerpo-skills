@@ -1,0 +1,15 @@
+name: kerpo-skills-tdd
+version: 1.14.0
+description: Test-driven development and unit test review skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

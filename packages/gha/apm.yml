@@ -1,0 +1,15 @@
+name: kerpo-skills-gha
+version: 1.14.0
+description: GitHub Actions skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

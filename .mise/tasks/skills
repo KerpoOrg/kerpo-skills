@@ -53,7 +53,7 @@ cmd_lint() {
   while IFS= read -r f; do
     [[ -n "$f" ]] || continue
     files+=("$f")
-  done < <({ find scripts .mise/tasks -type f \( -name '*.sh' -o -path './.mise/tasks/*' ! -name '*.*' \) ! -name '.*'; find .apm/skills -type f -path '*/scripts/*.sh'; } | sort)
+  done < <({ find scripts .mise/tasks -type f \( -name '*.sh' -o -path './.mise/tasks/*' ! -name '*.*' \) ! -name '.*'; find packages -type f -path '*/scripts/*.sh'; } | sort)
 
   if [[ ${#files[@]} -eq 0 ]]; then
     echo "Info: no shell scripts to lint" >&2
@@ -80,7 +80,8 @@ cmd_evals() {
 
   while IFS= read -r skill_name; do
     [[ -n "$skill_name" ]] || continue
-    local evals_file=".apm/skills/$skill_name/evals/evals.json"
+    local evals_file
+    evals_file="$(echo packages/*/.apm/skills/"$skill_name"/evals/evals.json)"
     [[ -f "$evals_file" ]] || continue
     count=$(jq 'if type == "array" then length else (.evals | length) end' "$evals_file" 2>/dev/null || echo 0)
     total=$((total + count))
@@ -123,14 +124,23 @@ cmd_triggers() {
 }
 
 list_skills() {
-  find .apm/skills -name 'evals.json' | while IFS= read -r f; do
+  find packages -name 'evals.json' | while IFS= read -r f; do
     dirname "$(dirname "$(dirname "$f")")" | xargs basename
   done | sort -u
 }
 
 cmd_install() {
+  # apm pack refuses in-repo path dependencies, so bundle all packs as one
+  # flat package. Consumers never see this: they install from git tags.
   rm -rf build/
-  apm pack
+  mkdir -p build/stage/.apm
+  local p
+  for p in packages/*/; do
+    cp -R "${p}.apm/." build/stage/.apm/
+  done
+  cp LICENSE build/stage/
+  sed '/^ *- \.\/packages\//d; s/^  apm:$/  apm: []/' apm.yml > build/stage/apm.yml
+  (cd build/stage && apm pack -o ..)
   # shellcheck disable=SC2086
   if [[ "$global" == "true" ]]; then
     apm install -g build/kerpo-skills-*

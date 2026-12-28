@@ -2,9 +2,12 @@
 set -euo pipefail
 
 SKILL_NAME="${1:-}"
+PACK="${2:-}"
+packs="$(for d in packages/*/; do basename "$d"; done | paste -sd ' ' -)"
 
-if [[ -z "$SKILL_NAME" ]]; then
-  echo "Usage: $0 kerpo-<name>" >&2
+if [[ -z "$SKILL_NAME" || -z "$PACK" ]]; then
+  echo "Usage: $0 kerpo-<name> <pack>" >&2
+  echo "Packs: $packs" >&2
   exit 1
 fi
 
@@ -13,12 +16,20 @@ if [[ ! "$SKILL_NAME" =~ ^kerpo-[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
   exit 1
 fi
 
-SKILL_DIR=".apm/skills/$SKILL_NAME"
-
-if [[ -d "$SKILL_DIR" ]]; then
-  echo "Error: $SKILL_DIR already exists" >&2
+if [[ ! -f "packages/$PACK/apm.yml" ]]; then
+  echo "Error: no pack '$PACK'. Packs: $packs" >&2
   exit 1
 fi
+
+# Names must be unique across packs: APM keeps only one copy of a duplicate.
+for existing in packages/*/.apm/skills/"$SKILL_NAME"; do
+  if [[ -d "$existing" ]]; then
+    echo "Error: $existing already exists" >&2
+    exit 1
+  fi
+done
+
+SKILL_DIR="packages/$PACK/.apm/skills/$SKILL_NAME"
 
 mkdir -p "$SKILL_DIR/evals"
 

@@ -98,7 +98,7 @@ Results are parsed from the JSON event stream:
 ## Reading results
 
 ```
-.apm/skills/<skill>/evals/trigger-results.json      # trigger pass/fail per query
+packages/<pack>/.apm/skills/<skill>/evals/trigger-results.json      # trigger pass/fail per query
 <skill>-workspace/iteration-N/
 ├── eval-<slug>/with_skill/                         # response.txt, timing.json, grading.json
 ├── eval-<slug>/without_skill/
@@ -152,5 +152,5 @@ and on `workflow_dispatch`:
 
 It is deliberately separate from the PR **CI** workflow: a free model is slow
 and near-miss noise is high, so a required PR check would be flaky. To gate PRs
-on changed skills later, add a `pull_request` trigger that diffs `.apm/skills/`
+on changed skills later, add a `pull_request` trigger that diffs `packages/`
 and runs `./scripts/test-triggers.sh <skill> 1` for each touched skill.

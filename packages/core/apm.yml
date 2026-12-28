@@ -1,0 +1,14 @@
+name: kerpo-skills-core
+version: 1.14.0
+description: Always-on rules, repository policy, and git and worktree skills
+author: kerpo
+license: MIT
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

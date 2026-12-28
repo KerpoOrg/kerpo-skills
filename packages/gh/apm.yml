@@ -1,0 +1,15 @@
+name: kerpo-skills-gh
+version: 1.14.0
+description: GitHub pull request, dependency-bot, and content policy skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

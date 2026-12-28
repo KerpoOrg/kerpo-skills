@@ -4,6 +4,8 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck disable=SC1091
 . "$SCRIPT_DIR/lib/opencode-eval.sh"
+# shellcheck disable=SC1091
+. "$SCRIPT_DIR/lib/skill-dir.sh"
 
 SKILL_NAME="${1:-}"
 RUNS="${2:-3}"
@@ -13,14 +15,9 @@ if [[ -z "$SKILL_NAME" ]]; then
   exit 1
 fi
 
-SKILL_DIR=".apm/skills/$SKILL_NAME"
+SKILL_DIR="$(skill_dir "$SKILL_NAME")"
 QUERIES_FILE="$SKILL_DIR/evals/eval_queries.json"
 RESULTS_FILE="$SKILL_DIR/evals/trigger-results.json"
-
-if [[ ! -d "$SKILL_DIR" ]]; then
-  echo "Error: $SKILL_DIR not found" >&2
-  exit 1
-fi
 
 if [[ ! -f "$QUERIES_FILE" ]]; then
   echo "Error: $QUERIES_FILE not found" >&2

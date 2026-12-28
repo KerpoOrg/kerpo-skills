@@ -1,0 +1,15 @@
+name: kerpo-skills-t3c
+version: 1.14.0
+description: T3 Code setup skills
+author: kerpo
+license: MIT
+dependencies:
+  apm:
+    - ../core
+  mcp: []
+includes: auto
+targets:
+  - claude
+  - cursor
+  - opencode
+scripts: {}

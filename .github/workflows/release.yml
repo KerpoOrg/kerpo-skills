@@ -51,7 +51,7 @@ jobs:
             exit 1
           fi
           test -f apm.yml || { echo "apm.yml missing"; exit 1; }
-          test -d .apm/skills || { echo ".apm/skills missing"; exit 1; }
+          test -f packages/core/apm.yml || { echo "packages/core/apm.yml missing"; exit 1; }
           grep -Eq '^name:[[:space:]]*kerpo-skills' apm.yml || { echo "unexpected package name"; exit 1; }
 
       - name: Audit skills
@@ -93,12 +93,12 @@ jobs:
           echo "next=$next" >> "$GITHUB_OUTPUT"
           echo "Bumping $current -> $next"
 
-      - name: Bump apm.yml
+      - name: Bump every apm.yml
         if: ${{ !inputs.dry_run }}
         env:
           NEXT: ${{ steps.version.outputs.next }}
         run: |
-          sed -i -E "s/^version:.*/version: $NEXT/" apm.yml
+          sed -i -E "s/^version:.*/version: $NEXT/" apm.yml packages/*/apm.yml
 
       - name: Commit, tag, and release
         if: ${{ !inputs.dry_run }}
@@ -113,7 +113,7 @@ jobs:
           if git diff --quiet; then
             echo "No file changes to commit; tagging anyway."
           else
-            git add apm.yml
+            git add apm.yml packages/*/apm.yml
             git commit -m "Release $NEXT"
           fi
 

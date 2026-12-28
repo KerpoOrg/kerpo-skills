@@ -23,11 +23,11 @@ while IFS= read -r f; do
     failed="${failed}  ${f}"$'\n'
   fi
 done <<EOF
-$(find .apm/skills .apm/agents .apm/instructions -name '*.md' 2>/dev/null | sort)
+$(find packages/*/.apm -name '*.md' 2>/dev/null | sort)
 EOF
 
 if [ "$count" -eq 0 ]; then
-  echo "Error: no markdown under .apm/skills/, .apm/agents/, or .apm/instructions/" >&2
+  echo "Error: no markdown under packages/*/.apm/" >&2
   exit 1
 fi
 
