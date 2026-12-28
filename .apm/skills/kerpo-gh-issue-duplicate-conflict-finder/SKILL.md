@@ -16,6 +16,15 @@ Finds likely duplicates/related/conflicting issues for a target GitHub issue
 and writes the results into an owned marker-bounded section inside the issue
 body.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## When to use
 - “find duplicates for issue #N”
 - “check issue #N for related/conflicting issues”

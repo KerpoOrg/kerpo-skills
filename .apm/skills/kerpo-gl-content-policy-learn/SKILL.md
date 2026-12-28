@@ -21,6 +21,15 @@ issues, and comments by "learning" from existing repo history. Intended to be
 consumed by other `kerpo-gl-*` skills so they follow local conventions
 (section names, checklists, linking keywords, tone).
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## When to use
 - User asks to "learn MR/issue conventions from this repo"
 - User asks to "generate a content policy from GitLab history"
@@ -104,10 +113,23 @@ Use idempotent markers in each target file:
 
 Replace only the marker-bounded section; leave everything else untouched.
 
-### Step 5 — Confirm to user
+### Step 5 — Link the policy from the umbrella index
+Agents find written policy through `.kerpo-skill-policy/index.md`. Under its
+`## Policies` heading, make sure there is one link to `.gitlab/content-policy.md`:
+
+```markdown
+- [.gitlab/content-policy.md](../.gitlab/content-policy.md): GitLab content conventions
+```
+
+Update the line if the file is already linked; do not add a second one. Remove
+"None yet." if it is there. Leave the rest of the index alone. If the index
+does not exist, run `kerpo-skill-policy-init` first; it creates the index and
+the `AGENTS.md` pointer.
+
+### Step 6 — Confirm to user
 Report:
 - What evidence windows you used (e.g. MRs merged last 20, issues last 20, etc.)
-- Which files you updated/created
+- Which files you updated/created, including the index link
 - 3-6 extracted conventions in plain language (so the user can sanity-check)
 
 ## Gotchas

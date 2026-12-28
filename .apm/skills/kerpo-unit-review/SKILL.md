@@ -22,6 +22,15 @@ already written, not for tests you're writing test-first (see `kerpo-tdd`
 for that loop) and not for units that have no tests yet (see
 `kerpo-unit-find-untested-candidates`).
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Anti-patterns to check
 
 ### Implementation-coupled

@@ -21,6 +21,15 @@ OpenCode isolation harness, and record output plus timing.
 If you need the exact harness steps, read
 [references/opencode-one-case.md](references/opencode-one-case.md).
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## Instructions
 
 1. Confirm `.apm/skills/kerpo-<name>/` and workspace

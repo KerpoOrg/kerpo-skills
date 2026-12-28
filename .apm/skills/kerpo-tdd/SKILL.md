@@ -26,6 +26,15 @@ When exploring the codebase, read `CONTEXT.md` (if it exists) so test names
 and interface vocabulary match the project's domain language, and respect
 ADRs in the area you're touching.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## What a good test is
 
 Tests verify behavior through public interfaces, not implementation details.

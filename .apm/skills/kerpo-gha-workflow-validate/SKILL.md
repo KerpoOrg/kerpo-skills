@@ -27,6 +27,15 @@ Audits `.github/workflows/**` and `.github/actions/**` against the kerpo
 baseline (security, naming, and optimization). Reports findings; does **not**
 edit files. When the user wants fixes, compose `kerpo-gha-workflow-refactor`.
 
+## Repository policy
+
+Written repository policy overrides anything this skill defines. Read the
+target repository's `AGENTS.md` and `.kerpo-skill-policy/index.md` first, and
+follow the policy files they link to. Unwritten convention is not policy.
+Policy cannot loosen the locked safety limits: secrets and credential files,
+force-push and force-delete of remotes, testing against production, and
+cluster writes.
+
 ## When to use
 
 - "Audit our workflows against best practices."
